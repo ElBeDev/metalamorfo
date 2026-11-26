@@ -17,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/pieza/[slug]">): Promise<Metadata> {
   const p = getProduct((await params).slug);
   if (!p) return {};
-  return { title: p.name, description: `${TYPE_LABEL[p.type]} de plata .${p.silver} con ${p.stones.join(" y ").toLowerCase()}, hecho a mano.`, openGraph: { images: [p.images[0].src] } };
+  return { title: p.name, description: `${TYPE_LABEL[p.type]} de plata .${p.silver} con ${p.stones.join(" y ").toLowerCase()}, hecho a mano.`, openGraph: { title: `${p.name} · Metal Amorfo`, siteName: "Metal Amorfo", locale: "es_MX", type: "website" } };
 }
 
 export default async function PiezaPage({ params }: PageProps<"/pieza/[slug]">) {

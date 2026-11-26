@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: "Metal Amorfo · Joyería en plata hecha a mano", template: "%s · Metal Amorfo" },
   description: "Joyería artesanal en plata .950 con piedras naturales: ópalo, turquesa, labradorita, jade y más. Piezas únicas hechas a mano en México.",
+  openGraph: { siteName: "Metal Amorfo", locale: "es_MX", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = { themeColor: "#2f3529", viewportFit: "cover" };
