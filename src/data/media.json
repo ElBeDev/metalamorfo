@@ -1,0 +1,188 @@
+{
+ "hero-1": {
+  "src": "/img/hero-1.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "hero-2": {
+  "src": "/img/hero-2.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "hero-3": {
+  "src": "/img/hero-3.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "hero-4": {
+  "src": "/img/hero-4.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "turquesas": {
+  "src": "/img/turquesas.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "boceto": {
+  "src": "/img/boceto.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "opalos-mano": {
+  "src": "/img/opalos-mano.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "taller-mesa": {
+  "src": "/img/taller-mesa.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "fundicion": {
+  "src": "/img/fundicion.webp",
+  "w": 1080,
+  "h": 1350,
+  "hi": true
+ },
+ "mandi-piedras": {
+  "src": "/img/mandi-piedras.webp",
+  "w": 1080,
+  "h": 1350,
+  "hi": true
+ },
+ "mandi": {
+  "src": "/img/mandi.webp",
+  "w": 999,
+  "h": 1000,
+  "hi": true
+ },
+ "mandi-taller": {
+  "src": "/img/mandi-taller.webp",
+  "w": 1080,
+  "h": 1350,
+  "hi": true
+ },
+ "stand-medieval": {
+  "src": "/img/stand-medieval.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "feria": {
+  "src": "/img/feria.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "taller": {
+  "src": "/img/taller.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "sueno": {
+  "src": "/img/sueno.webp",
+  "w": 1080,
+  "h": 1440,
+  "hi": true
+ },
+ "piedras-disponibles": {
+  "src": "/img/piedras-disponibles.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "labradoritas-ambar": {
+  "src": "/img/labradoritas-ambar.webp",
+  "w": 1080,
+  "h": 1080,
+  "hi": true
+ },
+ "piedras-mano": {
+  "src": "/img/piedras-mano.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "amatistas": {
+  "src": "/img/amatistas.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "jade-piedras": {
+  "src": "/img/jade-piedras.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "ambar-piedras": {
+  "src": "/img/ambar-piedras.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "lapis-mano": {
+  "src": "/img/lapis-mano.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "musgo-piedras": {
+  "src": "/img/musgo-piedras.webp",
+  "w": 468,
+  "h": 468,
+  "hi": false
+ },
+ "turmalina": {
+  "src": "/img/turmalina.webp",
+  "w": 512,
+  "h": 640,
+  "hi": false
+ },
+ "opalos-disp": {
+  "src": "/img/opalos-disp.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "trapiche": {
+  "src": "/img/trapiche.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "turquesa-lote": {
+  "src": "/img/turquesa-lote.webp",
+  "w": 868,
+  "h": 868,
+  "hi": true
+ },
+ "prehnitas": {
+  "src": "/img/prehnitas.webp",
+  "w": 1440,
+  "h": 1440,
+  "hi": true
+ },
+ "malaquita": {
+  "src": "/img/malaquita.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ },
+ "crisocola": {
+  "src": "/img/crisocola.webp",
+  "w": 640,
+  "h": 640,
+  "hi": false
+ }
+}

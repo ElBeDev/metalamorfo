@@ -1,0 +1,4426 @@
+[
+ {
+  "id": 0,
+  "slug": "solitario-de-moissanita",
+  "name": "Solitario de Moissanita",
+  "type": "anillo",
+  "stones": [
+   "Moissanita"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Moissanita 💎  montada en plata 925",
+  "lore": "",
+  "price": 1499,
+  "status": "disponible",
+  "featured": true,
+  "date": "June 23, 2026",
+  "likes": 19,
+  "ig": "https://www.instagram.com/p/DZ814f_DcBv/",
+  "images": [
+   {
+    "src": "/piezas/solitario-de-moissanita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/solitario-de-moissanita-1.webp",
+    "w": 720,
+    "h": 720
+   },
+   {
+    "src": "/piezas/solitario-de-moissanita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/solitario-de-moissanita-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/solitario-de-moissanita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 1,
+  "slug": "expansores-de-jade",
+  "name": "Expansores de Jade",
+  "type": "otros",
+  "stones": [
+   "Jade"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "\"En el arte no hay excesos, cada pieza es diferente, hay alma, intensión e inspiración\"",
+  "lore": "Mis primeros expansores de plata ✨\nCon unos hermosos jades 💚\nQuedaron lindos, no?\n\nManda mensaje para cotizar los tuyos.\nPiezas únicas en @metal_amorfo",
+  "price": 1649,
+  "status": "disponible",
+  "featured": true,
+  "date": "February 6, 2026",
+  "likes": 35,
+  "ig": "https://www.instagram.com/p/DUcIAaGDYPT/",
+  "images": [
+   {
+    "src": "/piezas/expansores-de-jade-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/expansores-de-jade-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/expansores-de-jade-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/expansores-de-jade-3.webp",
+    "w": 720,
+    "h": 720
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "slug": "abrazo-del-bosque",
+  "name": "Abrazo del Bosque",
+  "type": "anillo",
+  "stones": [
+   "Peridoto"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": "7-8",
+  "adjustable": true,
+  "techniques": [
+   "Oxidado",
+   "Ajustable",
+   "Detalles de alambre",
+   "Texturas"
+  ],
+  "lead": "Peridoto 💚",
+  "lore": "Anillo ajustable 7-8\nTrabajo artesanal.\nDetalles de alambre, textura y oxidado de plata.\n\nMe gusta mucho el verde del peridoto, es como un abrazo del bosque.\n\nEl peridoto es una gema cálida, suave,  de color verde oliva amarillento y es uno de los pocos minerales en el mundo que se producen en un solo color.",
+  "price": 1149,
+  "status": "disponible",
+  "featured": true,
+  "date": "October 11, 2026",
+  "likes": 18,
+  "ig": "https://www.instagram.com/p/DeXXPluoLf_/",
+  "images": [
+   {
+    "src": "/piezas/abrazo-del-bosque-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/abrazo-del-bosque-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/abrazo-del-bosque-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/abrazo-del-bosque-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/abrazo-del-bosque-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "slug": "dije-obsidiana-y-granate",
+  "name": "Dije Obsidiana y Granate",
+  "type": "dije",
+  "stones": [
+   "Obsidiana",
+   "Granate"
+  ],
+  "collections": [
+   "fosiles",
+   "fuego"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Soldadura por fundición",
+   "Detalles de alambre",
+   "Texturas"
+  ],
+  "lead": "Obsidiana y granate 🖤❤️\nMontados en plata 925.\nTrabajo artesanal, alambre de diferentes calibres con textura por fundición.",
+  "lore": "",
+  "price": 1599,
+  "status": "disponible",
+  "featured": true,
+  "date": "October 11, 2026",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/DeXC_mAIBD5/",
+  "images": [
+   {
+    "src": "/piezas/dije-obsidiana-y-granate-0.webp",
+    "w": 1079,
+    "h": 1080
+   },
+   {
+    "src": "/piezas/dije-obsidiana-y-granate-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-obsidiana-y-granate-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-obsidiana-y-granate-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-obsidiana-y-granate-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "slug": "dije-musgo-y-peridoto",
+  "name": "Dije Musgo y Peridoto",
+  "type": "dije",
+  "stones": [
+   "Ágata musgosa",
+   "Peridoto"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Ágata musgosa y peridoto! 💚",
+  "lore": "Montadas sobre plata ley 925.\nTrabajo artesanal.",
+  "price": 1599,
+  "status": "disponible",
+  "featured": false,
+  "date": "October 10, 2026",
+  "likes": 26,
+  "ig": "https://www.instagram.com/p/DeVTyGbDdO6/",
+  "images": [
+   {
+    "src": "/piezas/dije-musgo-y-peridoto-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-musgo-y-peridoto-1.webp",
+    "w": 1079,
+    "h": 1080
+   },
+   {
+    "src": "/piezas/dije-musgo-y-peridoto-2.webp",
+    "w": 1079,
+    "h": 1080
+   },
+   {
+    "src": "/piezas/dije-musgo-y-peridoto-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-musgo-y-peridoto-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "slug": "anillo-turquesa-gota",
+  "name": "Anillo Turquesa Gota",
+  "type": "anillo",
+  "stones": [
+   "Turquesa"
+  ],
+  "collections": [
+   "turquesas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Turquesa 🩵💚🩵",
+  "lore": "Trabajo artesanal, diferentes técnicas, plata 950\n\nLa formación de la turquesa es de millones de años, este proceso geológico es único y natural al igual que cada pieza formada.\n\nEn su formación se filtra el agua de lluvia en la roca madre y está disuelve los minerales que hay en ella ricos en cobre y aluminio, con el paso del tiempo (millones de años) se cristaliza hasta formar la gema 💚",
+  "price": 1149,
+  "status": "disponible",
+  "featured": true,
+  "date": "August 22, 2026",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/DcWM2CXIJ8Y/",
+  "images": [
+   {
+    "src": "/piezas/anillo-turquesa-gota-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-gota-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-gota-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-gota-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-gota-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "slug": "anillo-amonite",
+  "name": "Anillo Amonite",
+  "type": "anillo",
+  "stones": [
+   "Amonite"
+  ],
+  "collections": [
+   "fosiles"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Detalles de alambre",
+   "Texturas"
+  ],
+  "lead": "Los amonites fueron en su momento los animales más abundantes de los mares.\nEn la actualidad se han identificado más de 10,000 especies 💚",
+  "lore": "Existiendo hace millones de años ahora vive como fósil en esta pieza de plata 925 con diferentes texturas de alambre, polvo y efecto pavonado.\n\nUn poquito del proceso 😁",
+  "price": 1499,
+  "status": "disponible",
+  "featured": true,
+  "date": "August 21, 2026",
+  "likes": 26,
+  "ig": "https://www.instagram.com/p/DcVPv2BFrwF/",
+  "images": [
+   {
+    "src": "/piezas/anillo-amonite-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amonite-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amonite-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amonite-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amonite-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "slug": "colgante-jade-ancestral",
+  "name": "Colgante Jade Ancestral",
+  "type": "dije",
+  "stones": [
+   "Jade"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Soldadura por fundición"
+  ],
+  "lead": "Jade, la gema ancestral 💚",
+  "lore": "Montada en un cinturón de plata, trabajo realizado en soldadura por fundición por eso el acabado rústico o texturizado.\n\nEl jade es una roca ornamental muy resistente característica por su color verde.\n\nAunque el verde esmeralda es el más conocido el Jade se presenta en una amplia gama desde el esmeralda hasta el verde manzana pero también existen en blanco, lavanda, amarillo y marrón y puede variar desde opaco hasta translúcido.\n\nEl Jade era más valioso que el oro para civilizaciones ancestrales como la Maya, Olmeca y Azteca simbolizando la vida, la fertilidad, el aliento y la eternidad.\n\njoyeriaenplata",
+  "price": 1349,
+  "status": "disponible",
+  "featured": true,
+  "date": "July 21, 2026",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/DbD1DFZEUo1T7SRg9e1jp0h6-1TnBQx3KXWqBo0/",
+  "images": [
+   {
+    "src": "/piezas/colgante-jade-ancestral-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/colgante-jade-ancestral-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/colgante-jade-ancestral-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/colgante-jade-ancestral-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/colgante-jade-ancestral-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "slug": "colgante-amatista-protectora",
+  "name": "Colgante Amatista Protectora",
+  "type": "dije",
+  "stones": [
+   "Amatista"
+  ],
+  "collections": [
+   "violetas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Soldadura por fundición"
+  ],
+  "lead": "Punta natural de cuarzo amatista 💜\nCUARZO PROTECTOR.",
+  "lore": "Montado sobre un cinturón con argollas.\nLa técnica del aro es soldadura por fundición por eso el acabado rústico o texturizado.\n\nLa AMATISTA es una variedad de cuarzo.\n\nSu color morado se debe a impurezas de hierro dentro de la estructura del cuarzo las cuales son alteradas por la radiación natural de la tierra.\n\nSus yacimientos se encuentran en Uruguay y Brasil.\n\nEste cuarzo transmuta la energía mala a energía positiva.\n\njoyeriaenplata",
+  "price": 1349,
+  "status": "disponible",
+  "featured": false,
+  "date": "July 21, 2026",
+  "likes": 18,
+  "ig": "https://www.instagram.com/p/DbDxkQRkX1V/",
+  "images": [
+   {
+    "src": "/piezas/colgante-amatista-protectora-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/colgante-amatista-protectora-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/colgante-amatista-protectora-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/colgante-amatista-protectora-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/colgante-amatista-protectora-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "slug": "trio-de-turquesas",
+  "name": "Trío de Turquesas",
+  "type": "anillo",
+  "stones": [
+   "Turquesa"
+  ],
+  "collections": [
+   "turquesas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillos sencillos con turquesa 🩵💚",
+  "lore": "Hablemos un poquito de la Turquesa.\n\nLa formación de la turquesa surge cuando el agua subterránea rica en cobre y aluminio se filtra a través de rocas, evaporándose y cristalizando, esto ocurre en regiones áridas.\n\nSu yacimiento principal es en México y Arizona.\n\nLas turquesas más valiosas son las de color azul que es atribuido al cobre.\n\nSon blandas, es decir se pueden romper fácilmente por lo que la mayoría de la turquesa ya viene tratada.\n\nAlgunas vienen con impurezas de pirita esto surge al crecer cerca de algún yacimiento de esta misma.\n\nEs la piedra de la alegría y estimula el corazón 💚",
+  "price": 850,
+  "status": "disponible",
+  "featured": false,
+  "date": "July 21, 2026",
+  "likes": 19,
+  "ig": "https://www.instagram.com/p/DbDsbiJEWCm/",
+  "images": [
+   {
+    "src": "/piezas/trio-de-turquesas-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/trio-de-turquesas-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/trio-de-turquesas-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/trio-de-turquesas-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/trio-de-turquesas-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "slug": "anillos-de-prehnita",
+  "name": "Anillos de Prehnita",
+  "type": "anillo",
+  "stones": [
+   "Prehnita"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Prehnitas 💚",
+  "lore": "Montadas en plata 925.\n\nSabías que el color verde es el color que el ojo humano procesa con menor esfuerzo? Por eso mirar una prehnita provoca calma, relajación y frescura 💚\n\nEsta piedra simboliza el orden, la paz interior y la conexión con el entorno.\nEs hermosa en sus tonos verdes (desde verde manzana hasta verde oliva) y amarillentos.\n\nPregunta por las piezas disponibles 📩",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "June 24, 2026",
+  "likes": 17,
+  "ig": "https://www.instagram.com/p/DZ-c1kAoCoF/",
+  "images": [
+   {
+    "src": "/piezas/anillos-de-prehnita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillos-de-prehnita-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillos-de-prehnita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillos-de-prehnita-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillos-de-prehnita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "slug": "anillo-de-ambar",
+  "name": "Anillo de Ámbar",
+  "type": "anillo",
+  "stones": [
+   "Ámbar"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Ámbar 💛",
+  "lore": "Montado en plata 925\n\nCon sus tonos dorados y su cálido brillo el Ámbar es una resina vegetal fosilizada que proviene de restos de árboles de millones de años de antigüedad.\nNo es un mineral, sino una gema orgánica que se formó cuando la resina líquida de antiguos árboles  atrapó aire, plantas o insectos, y se endureció bajo la tierra 💚",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "June 23, 2026",
+  "likes": 13,
+  "ig": "https://www.instagram.com/p/DZ89cCODaND/",
+  "images": [
+   {
+    "src": "/piezas/anillo-de-ambar-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-de-ambar-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-de-ambar-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-de-ambar-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-de-ambar-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "slug": "anillo-labradorita-azul",
+  "name": "Anillo Labradorita Azul",
+  "type": "anillo",
+  "stones": [
+   "Labradorita"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Detalles de alambre"
+  ],
+  "lead": "Labradorita montada en plata 950 ✨",
+  "lore": "Anillo artesanal con detalles de alambre y polvo de plata.",
+  "price": 1149,
+  "status": "disponible",
+  "featured": true,
+  "date": "May 17, 2026",
+  "likes": 16,
+  "ig": "https://www.instagram.com/p/DYeCSujjUrq/",
+  "images": [
+   {
+    "src": "/piezas/anillo-labradorita-azul-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-azul-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-azul-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-azul-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-azul-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "slug": "brazalete-opalo-mexicano",
+  "name": "Brazalete Ópalo Mexicano",
+  "type": "brazalete",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Brazalete de plata con Ópalo mexicano.\nÓpalo con color, cantera e iridiscencia ✨",
+  "lore": "",
+  "price": 2799,
+  "status": "disponible",
+  "featured": true,
+  "date": "February 27, 2026",
+  "likes": 18,
+  "ig": "https://www.instagram.com/p/DVRQ8jIDSKy/",
+  "images": [
+   {
+    "src": "/piezas/brazalete-opalo-mexicano-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-opalo-mexicano-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-opalo-mexicano-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-opalo-mexicano-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-opalo-mexicano-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "slug": "anillo-prehnita-palida",
+  "name": "Anillo Prehnita Pálida",
+  "type": "anillo",
+  "stones": [
+   "Prehnita"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "925",
+  "size": "9",
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo artesanal en talla 9 ✨\nPlata ley 925.",
+  "lore": "El mineral, una prehnita de un bello color verde pálido, este mineral posee un brillo vítreo y translúcido 💚",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "February 27, 2026",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/DVREVDpDTsa/",
+  "images": [
+   {
+    "src": "/piezas/anillo-prehnita-palida-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-prehnita-palida-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-prehnita-palida-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-prehnita-palida-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-prehnita-palida-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "slug": "brazalete-cuarzo-rosa",
+  "name": "Brazalete Cuarzo Rosa",
+  "type": "brazalete",
+  "stones": [
+   "Cuarzo rosa"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Detalles de alambre"
+  ],
+  "lead": "Cuarzo rosa montado en plata 925\nBrazalete con anillo, detalles de alambre, polvo y efecto pavonado ✨",
+  "lore": "Trabajo 100 % artesanal.\nQuieres ver el proceso? 👀\n\nEl Cuarzo Rosa 🩷 es un mineral de origen natural, una variedad de cuarzo macrocristalino.\n\nEste cuarzo es comúnmente conocido como la \"piedra del amor\", se considera un poderoso cristal curativo.\n\nEn su propiedad espiritual atrae y fortalece el amor en todas sus formas: pareja, familia, amigos y fomenta el amor propio, la aceptación y la apertura emocional.",
+  "price": 2449,
+  "status": "disponible",
+  "featured": false,
+  "date": "January 23, 2026",
+  "likes": 9,
+  "ig": "https://www.instagram.com/p/DT3yjOlDRbZ/",
+  "images": [
+   {
+    "src": "/piezas/brazalete-cuarzo-rosa-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-cuarzo-rosa-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-cuarzo-rosa-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-cuarzo-rosa-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-cuarzo-rosa-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "slug": "dije-amatista-y-agata",
+  "name": "Dije Amatista y Ágata",
+  "type": "dije",
+  "stones": [
+   "Amatista",
+   "Ágata musgosa"
+  ],
+  "collections": [
+   "verdes",
+   "violetas"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Dije de plata ley 925. Detalles ✨",
+  "lore": "Minerales: Amatista y Ágata",
+  "price": 1599,
+  "status": "disponible",
+  "featured": false,
+  "date": "December 12, 2025",
+  "likes": 22,
+  "ig": "https://www.instagram.com/p/DSLF_bND3hw/",
+  "images": [
+   {
+    "src": "/piezas/dije-amatista-y-agata-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-amatista-y-agata-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-amatista-y-agata-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-amatista-y-agata-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-amatista-y-agata-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "slug": "amuleto-tres-piedras",
+  "name": "Amuleto Tres Piedras",
+  "type": "dije",
+  "stones": [
+   "Peridoto",
+   "Ágata musgosa",
+   "Moldavita"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Detalles de alambre",
+   "Texturas"
+  ],
+  "lead": "El amuleto más bello, 3 piedras preciosas 💚\nQuieres conocer un poco de ellas? Te dejo la info ⬇️",
+  "lore": "Dije de plata ley 925\nDetalles de alambre, polvo de plata y efecto pavonado.\n\nPeridoto 1\nÁgata musgosa 2\nMoldavita 3 ☄️\n\nPeridoto:\n\nEl peridoto es una gema y \"idiocromática\" es decir que su color viene de la composición básica del mismo mineral y no de impurezas por lo tanto se encuentra solo en tonos verdes; es una de las pocas piedras preciosas con esta característica que se producen en un solo color, un verde oliva que varían en distintas tonalidades. 💚\n\nEn la antigüedad el peridoto fue considerado un regalo de la madre naturaleza los líderes que públicamente usaron esta gema fueron considerados amables justos y sabios.\n\nÁgata musgosa:\n\nEl ágata musgosa es una variedad de calcedonia (una forma de cuarzo) que no tiene las bandas típicas de otras ágatas, sino inclusiones minerales verdes (como clorita) que forman patrones que parecen musgo, plantas o follaje, dándole un aspecto natural único.\nGeneralmente transparente o de color lima, con \"musgo\" verde dentro, aunque puede tener tonos rojizos/marrones.\nCada pieza es única debido a sus patrones orgánicos,\n\nMoldavita:\n\nLa moldavita es un vidrio natural, de color verde oliva, formado por el impacto de un meteorito hace unos 15 millones de años en el sur de Alemania, que fundió rocas terrestres expulsándolas a la atmósfera y solidificándose en el aire.\nConsiderada una tectita y una piedra preciosa, es valorada por su origen \"alienígena\", su rareza, su textura rugosa y sus supuestas propiedades de crecimiento espiritual.\nValorada por su energía de alta vibración para la transformación y el crecimiento espiritual, acelerando la evolución personal, conectando con planos superiores, activando chakras (especialmente el corazón y el tercer ojo) y eliminando bloqueos, usándose en joyería y como amuleto para potenciar la conciencia y la vitalidad.",
+  "price": 1949,
+  "status": "disponible",
+  "featured": true,
+  "date": "December 10, 2025",
+  "likes": 20,
+  "ig": "https://www.instagram.com/p/DSFwyS0jRCp/",
+  "images": [
+   {
+    "src": "/piezas/amuleto-tres-piedras-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/amuleto-tres-piedras-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/amuleto-tres-piedras-2.webp",
+    "w": 720,
+    "h": 720
+   },
+   {
+    "src": "/piezas/amuleto-tres-piedras-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/amuleto-tres-piedras-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "slug": "anillo-piedra-luna-gota",
+  "name": "Anillo Piedra Luna Gota",
+  "type": "anillo",
+  "stones": [
+   "Labradorita blanca"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Labradorita blanca y Amatista 🤍💜",
+  "lore": "LABRADORITA BLANCA 🤍\n\nTambién conocida como Piedra Luna es un mineral que produce un efecto visual similar al de las labradoritas normales.\n\nEl color azul en la labradorita blanca se debe a un fenómeno óptico llamado \"labradorescencia\" que es la interferencia de la luz en las finas capas internas del mineral.\n\nEstás capas dispersan la luz blanca reflejandola en diferentes colores, principalmente azules y amarillos dando lugar al brillo metálico y tornasolado característico de la piedra.\n\nEs un cristal que se asocia con la energía femenina, la intuición, la fertilidad y los ciclos de la vida.\n\nAMATISTA 💜\n\nLa amatista es una variedad del cuarzo de color violeta su tonalidad púrpura, que puede variar desde el lila pálido hasta el violeta profundo, se debe a la presencia de iones de hierro y a la exposición a radiaciones naturales.\n\nEs una gema semipreciosa y de los cuarzos más importantes ya que son piedras protectoras, curativas y espirituales.\n\nAyuda a relajar la mente, se usa mucho en prácticas de meditación por si meditas es muy bueno tener un cuarzo de amatista porque facilita la conexión con lo divino.",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "November 29, 2025",
+  "likes": 15,
+  "ig": "https://www.instagram.com/p/DRo43ZhDTY5/",
+  "images": [
+   {
+    "src": "/piezas/anillo-piedra-luna-gota-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-piedra-luna-gota-1.webp",
+    "w": 720,
+    "h": 720
+   },
+   {
+    "src": "/piezas/anillo-piedra-luna-gota-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-piedra-luna-gota-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-piedra-luna-gota-4.webp",
+    "w": 720,
+    "h": 720
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "slug": "dije-prehnita",
+  "name": "Dije Prehnita",
+  "type": "dije",
+  "stones": [
+   "Prehnita"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Dije de plata ley 925 con una bella prehnita 💚",
+  "lore": "La Prehnita es un mineral que se caracteriza por su bello color verde, suele ser translúcida o semitransparente, con un tono que evoca la frescura primaveral.\nPuede ir del amarillo verdoso al blanco.\nLas rayas negras en la prehnita son inclusiones de turmalina negra un mineral que se forma junto con la prehnita en las cavidades de las rocas volcánicas.\nEstas inclusiones son lo que crea las finas líneas oscuras",
+  "price": 1349,
+  "status": "disponible",
+  "featured": false,
+  "date": "November 12, 2025",
+  "likes": 14,
+  "ig": "https://www.instagram.com/p/DQ-7Xn4jbLw/",
+  "images": [
+   {
+    "src": "/piezas/dije-prehnita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-prehnita-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-prehnita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-prehnita-3.webp",
+    "w": 720,
+    "h": 720
+   },
+   {
+    "src": "/piezas/dije-prehnita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "slug": "anillo-opalo-con-cantera",
+  "name": "Anillo Ópalo con Cantera",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Ópalo mexicano con cantera e iridiscencia ✨",
+  "lore": "La \"cantera del ópalo\" se refiere al ópalo matriz, es una variedad que se encuentra fundido con la roca madre, a menudo de color rojizo o canela.\n\nEl ópalo iridiscente muestra su juego de colores que cambian según el ángulo de visión y la luz, un fenómeno óptico causado por la difracción de la luz dentro de su estructura de esferas de sílice que es ya conocido como \"juego de colores\" y existen muchas variedades.",
+  "price": 1499,
+  "status": "disponible",
+  "featured": false,
+  "date": "November 11, 2025",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/DQ6zCHBjXHn/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-con-cantera-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-con-cantera-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-con-cantera-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-con-cantera-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-con-cantera-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "slug": "anillo-doble-con-cadenita",
+  "name": "Anillo Doble con Cadenita",
+  "type": "anillo",
+  "stones": [
+   "Granate"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo doble de plata con cadenita.\nMineral: Granate facetado",
+  "lore": "Los granates son un grupo de silicatos que han sido usados desde la edad de bronce como piedra preciosa\n\nSi bien la mayoría de la gente conoce su intenso tono rojo, en realidad existen muchos tipos diferentes de granate, cada uno con diferentes colores, composición y propiedades.",
+  "price": 1449,
+  "status": "disponible",
+  "featured": false,
+  "date": "October 6, 2025",
+  "likes": 15,
+  "ig": "https://www.instagram.com/p/DPfv9zRgHaS/",
+  "images": [
+   {
+    "src": "/piezas/anillo-doble-con-cadenita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-doble-con-cadenita-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-doble-con-cadenita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-doble-con-cadenita-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-doble-con-cadenita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "slug": "anillo-canasta-aguamarina",
+  "name": "Anillo Canasta Aguamarina",
+  "type": "anillo",
+  "stones": [
+   "Aguamarina"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Engaste canasta"
+  ],
+  "lead": "Anillo de plata con canasta.\nMineral: Aguamarina",
+  "lore": "La aguamarina es la variedad de color azul verdoso pálido del berilo al igual que la esmeralda, su color varía de un azul pálido a un azul verdoso intenso, causado por la presencia de hierro en su estructura cristalina.",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "October 6, 2025",
+  "likes": 9,
+  "ig": "https://www.instagram.com/p/DPfVisgDTKX/",
+  "images": [
+   {
+    "src": "/piezas/anillo-canasta-aguamarina-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-canasta-aguamarina-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-canasta-aguamarina-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-canasta-aguamarina-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-canasta-aguamarina-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "slug": "anillo-opalo-paisaje-aaa",
+  "name": "Anillo Ópalo Paisaje AAA",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Lámina texturizada"
+  ],
+  "lead": "Anillo de plata 950, lámina con detalles.\nÓpalo con paisaje, cantera e iridiscencia calidad AAA ✨\nQue hermoso 🥹",
+  "lore": "El ópalo es específicamente una variedad de sílice hidratada con una estructura amorfa (no cristalina), a diferencia de otros minerales como el cuarzo.\n\nSu rasgo distintivo es el juego de colores (opalescencia), que se manifiesta como reflejos iridiscentes que varían según la luz y el ángulo de visión ✨",
+  "price": 1799,
+  "status": "disponible",
+  "featured": true,
+  "date": "October 6, 2025",
+  "likes": 14,
+  "ig": "https://www.instagram.com/p/DPfQ2eVDX0V/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-paisaje-aaa-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-paisaje-aaa-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-paisaje-aaa-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-paisaje-aaa-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-paisaje-aaa-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "slug": "dije-moldavita",
+  "name": "Dije Moldavita",
+  "type": "dije",
+  "stones": [
+   "Moldavita"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Soldadura por fundición"
+  ],
+  "lead": "Moldavita montada en plata 950",
+  "lore": "La Moldavita es un vidrio natural de color verde formado por el impacto de un meteorito hace unos 15 millones de años.\nSe originó a partir de la fundición de rocas terrestres durante el impacto, la extrema presión y calor fundieron estas rocas, que fueron expulsadas a la atmósfera y se solidificaron en el aire al caer, formando este mineral.\nEs valiosa por su belleza y rareza, se calcula que se agotarán en los próximos 10 años",
+  "price": 1699,
+  "status": "disponible",
+  "featured": true,
+  "date": "October 6, 2025",
+  "likes": 14,
+  "ig": "https://www.instagram.com/p/DPe2W3EkiYN/",
+  "images": [
+   {
+    "src": "/piezas/dije-moldavita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-moldavita-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-moldavita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-moldavita-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-moldavita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "slug": "anillo-opalo-rosa",
+  "name": "Anillo Ópalo Rosa",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata 950\nÓpalo rosa con cantera e iridiscencia ✨",
+  "lore": "",
+  "price": 1499,
+  "status": "disponible",
+  "featured": false,
+  "date": "October 6, 2025",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/DPezRSXEm66/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-rosa-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-rosa-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-rosa-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-rosa-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-rosa-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "slug": "brazalete-tres-piedras",
+  "name": "Brazalete Tres Piedras",
+  "type": "brazalete",
+  "stones": [
+   "Amatista",
+   "Peridoto",
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos",
+   "verdes",
+   "violetas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Brazalete de plata.\nMinerales: Amatista, peridoto y un ópalo lechoso muy hermoso con iridiscencia ✨",
+  "lore": "",
+  "price": 3049,
+  "status": "disponible",
+  "featured": true,
+  "date": "October 6, 2025",
+  "likes": 18,
+  "ig": "https://www.instagram.com/p/DPeU1UTjTVK/",
+  "images": [
+   {
+    "src": "/piezas/brazalete-tres-piedras-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-tres-piedras-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-tres-piedras-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-tres-piedras-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/brazalete-tres-piedras-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "slug": "anillo-prehnita-y-turmalina",
+  "name": "Anillo Prehnita y Turmalina",
+  "type": "anillo",
+  "stones": [
+   "Prehnita"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata ley 950\nMineral: Prehnita 💚",
+  "lore": "La Prehnita es un mineral que se caracteriza por su bello color verde, suele ser translúcida o semitransparente, con un tono que evoca la frescura primaveral.\nPuede ir del amarillo verdoso al blanco.\nLas rayas negras en la prehnita son inclusiones de turmalina negra un mineral que se forma junto con la prehnita en las cavidades de las rocas volcánicas.\nEstas inclusiones son lo que crea las finas líneas oscuras ✨",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "October 5, 2025",
+  "likes": 13,
+  "ig": "https://www.instagram.com/p/DPckhIJjYDr/",
+  "images": [
+   {
+    "src": "/piezas/anillo-prehnita-y-turmalina-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-prehnita-y-turmalina-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-prehnita-y-turmalina-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-prehnita-y-turmalina-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-prehnita-y-turmalina-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "slug": "dije-musgo-y-opalo-lechoso",
+  "name": "Dije Musgo y Ópalo Lechoso",
+  "type": "dije",
+  "stones": [
+   "Ágata musgosa",
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos",
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Detalles de alambre"
+  ],
+  "lead": "Dije de plata ley 950. Detalles de alambre.",
+  "lore": "Ágata musgosa y ópalo lechoso",
+  "price": 1949,
+  "status": "disponible",
+  "featured": false,
+  "date": "July 12, 2025",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/DMCSzH_AeH5zHtxDn51WY-4LI9UftGOhmWfNs40/",
+  "images": [
+   {
+    "src": "/piezas/dije-musgo-y-opalo-lechoso-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-musgo-y-opalo-lechoso-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-musgo-y-opalo-lechoso-2.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "slug": "dije-apatito",
+  "name": "Dije Apatito",
+  "type": "dije",
+  "stones": [
+   "Apatito"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Detalles de alambre"
+  ],
+  "lead": "Dije de plata ley 950 con detalles de alambre.\nPiedra: Apatito",
+  "lore": "El apatito es conocido por su amplia gama de colores que pueden ser el verde, azul, violeta, amarillo, rosa, e incluso incoloro.\n\nEl color más apreciado es el azul, que puede variar desde un azul claro hasta un azul intenso 💙",
+  "price": 1349,
+  "status": "disponible",
+  "featured": false,
+  "date": "July 9, 2025",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/DL6k0gXsfvE/",
+  "images": [
+   {
+    "src": "/piezas/dije-apatito-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-apatito-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-apatito-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-apatito-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-apatito-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "slug": "dije-andalucita",
+  "name": "Dije Andalucita",
+  "type": "dije",
+  "stones": [
+   "Andalucita",
+   "Ópalo"
+  ],
+  "collections": [
+   "fosiles",
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Detalles de alambre"
+  ],
+  "lead": "Dije de plata ley 950. Detalles de alambre y efecto pavonado.\nÓpalo lechoso con iridiscencia arriba y una increíble Andalucita con fractales prismáticos.",
+  "lore": "La Andalucita no siempre cristaliza de manera visible pero cuando lo hace adopta formas de cristales prismaticos de base cuadrada o redondeada.\nEs única ❤️",
+  "price": 1949,
+  "status": "disponible",
+  "featured": false,
+  "date": "July 7, 2025",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/DL1AdVYtAw5/",
+  "images": [
+   {
+    "src": "/piezas/dije-andalucita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-andalucita-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-andalucita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-andalucita-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-andalucita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "slug": "anillo-turquesa-pavonado",
+  "name": "Anillo Turquesa Pavonado",
+  "type": "anillo",
+  "stones": [
+   "Turquesa"
+  ],
+  "collections": [
+   "turquesas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": true,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Ajustable",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo de plata ley 950, ajustable.\nDetalles de alambre, efecto pavonado y polvo de plata.\nPiedra: turquesa 💚🩵",
+  "lore": "",
+  "price": 1149,
+  "status": "disponible",
+  "featured": true,
+  "date": "July 6, 2025",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/DLx2KRFSVkZ/",
+  "images": [
+   {
+    "src": "/piezas/anillo-turquesa-pavonado-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-pavonado-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-pavonado-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-pavonado-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-pavonado-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "slug": "dije-tanzanita-y-musgo",
+  "name": "Dije Tanzanita y Musgo",
+  "type": "dije",
+  "stones": [
+   "Tanzanita",
+   "Ágata musgosa"
+  ],
+  "collections": [
+   "verdes",
+   "violetas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Detalles de alambre"
+  ],
+  "lead": "Dije de plata ley 950, detalles de alambre, efecto pavonado y doble piedra.",
+  "lore": "Arriba tanzanita y abajo ágata musgosa.\nEl ágata musgosa es una variedad de cuarzo o calcedonia  que se caracteriza por tener inclusiones verdes de minerales que se asemejan a musgo o plantas.\nHermosa por su traslucidez y color 🥹\nLa tanzanita es la variedad azul/púrpura del mineral zoisita, única de Tanzania, encontrándose solamente ahí.\nLa tanzanita cambia de apariencia según las condiciones de iluminación. Los azules se hacen más evidentes cuando se expone a luz fluorescente y los tonos violetas se aprecian mejor bajo luz incandescente.",
+  "price": 2249,
+  "status": "disponible",
+  "featured": false,
+  "date": "July 6, 2025",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/DLxxeQQSjLc/",
+  "images": [
+   {
+    "src": "/piezas/dije-tanzanita-y-musgo-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-tanzanita-y-musgo-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-tanzanita-y-musgo-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-tanzanita-y-musgo-3.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "slug": "anillo-jade-de-guatemala",
+  "name": "Anillo Jade de Guatemala",
+  "type": "anillo",
+  "stones": [
+   "Jade"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Lámina texturizada"
+  ],
+  "lead": "Anillo de plata ley 950 lámina con efecto polvo de plata.\nPiedra: hermosísimo Jade de Guatemala 💚",
+  "lore": "Hablemos del Jade..\n\nEl jade es un mineral cuyo nombre científico es \"jadeíta\" y procede de las montañas de Guatemala, donde se descubrió hace más de 3.000 años.\nEl valle de Montagua de Guatemala es una de las fuentes principales de la piedra en la región.\n\nCulturas tan distintas y distantes como la de China y Mesoamérica quedaron unidas desde la antigüedad por esta piedra preciosa, por ejemplo en la maya se colocaban sobre los cuerpos de los nobles y gobernantes fallecidos máscaras y objetos de jade para garantizarles la eternidad.\n\nDebido a su color verde, se asociaba con la vida, el agua, la vegetación (especialmente brotes de maíz) y la regeneración.\n\nLa rareza, dureza, llamativo color verde y el lustre pulido de la piedra eran todas razones por las cuales fue altamente valorado a través de la historia de Mesoamérica 💚",
+  "price": 1449,
+  "status": "disponible",
+  "featured": false,
+  "date": "May 14, 2025",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/DJqKchetbdJ/",
+  "images": [
+   {
+    "src": "/piezas/anillo-jade-de-guatemala-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-de-guatemala-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-de-guatemala-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-de-guatemala-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-de-guatemala-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "slug": "anillo-opalo-etiope",
+  "name": "Anillo Ópalo Etíope",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Doble aro"
+  ],
+  "lead": "Anillo de plata ley 950. Doble aro y detalles.\nPiedra: ópalo Etíope.",
+  "lore": "El ópalo etíope es un tipo de ópalo precioso, conocido por su impresionante juego de colores la diferencia a un Ópalo normal es que el ópalo etíope no viene en un solo tono de cuerpo, sino en un espectro vibrante de colores\nEs un tipo de ópalo relativamente nuevo descubierto en las regiones montañosas del norte de Etiopía.",
+  "price": 1799,
+  "status": "disponible",
+  "featured": false,
+  "date": "May 13, 2025",
+  "likes": 16,
+  "ig": "https://www.instagram.com/p/DJn1pyKtxjX/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-etiope-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-etiope-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-etiope-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-etiope-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-etiope-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "slug": "anillo-obsidiana-arana",
+  "name": "Anillo Obsidiana Araña",
+  "type": "anillo",
+  "stones": [
+   "Obsidiana"
+  ],
+  "collections": [
+   "fosiles"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Bisel",
+   "Detalles de alambre",
+   "Lámina texturizada"
+  ],
+  "lead": "Anillo de plata ley 950. Lámina con detalles de alambre, polvo de plata y efecto pavonado. Bisel con alambre y detalles también.\nPiedra: obsidiana araña.",
+  "lore": "Amo los anillos con muchos detalles 😛",
+  "price": 1449,
+  "status": "disponible",
+  "featured": false,
+  "date": "April 22, 2025",
+  "likes": 3,
+  "ig": "https://www.instagram.com/p/DIwG5lasWDr/",
+  "images": [
+   {
+    "src": "/piezas/anillo-obsidiana-arana-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-obsidiana-arana-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-obsidiana-arana-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-obsidiana-arana-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-obsidiana-arana-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "slug": "anillo-labradorita-blanca",
+  "name": "Anillo Labradorita Blanca",
+  "type": "anillo",
+  "stones": [
+   "Labradorita blanca"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Granulado (bolitas)",
+   "Aro abierto",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo de plata ley 950 aro abierto. Detalles de alambre y bolitas.\nPiedra: Labradorita blanca con ese bello fenómeno óptico su \"labradorescencia azul\"",
+  "lore": "",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "April 22, 2025",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/DIwEIFGsD8u/",
+  "images": [
+   {
+    "src": "/piezas/anillo-labradorita-blanca-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-blanca-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-blanca-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-blanca-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-blanca-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "slug": "anillo-opalo-negro-trenzado",
+  "name": "Anillo Ópalo Negro Trenzado",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Alambre trenzado",
+   "Efecto pavonado",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo de plata ley 950 detalles de alambre trenzado y efecto pavonado.\nPiedra: Ópalo negro con iridiscencia.",
+  "lore": "",
+  "price": 1799,
+  "status": "disponible",
+  "featured": false,
+  "date": "April 22, 2025",
+  "likes": 12,
+  "ig": "https://www.instagram.com/p/DIwADZTsfih/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-negro-trenzado-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "slug": "anillo-crisocola",
+  "name": "Anillo Crisocola",
+  "type": "anillo",
+  "stones": [
+   "Crisocola"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Granulado (bolitas)"
+  ],
+  "lead": "Anillo liso de plata ley 950 con detalles de bolitas.\nPiedra: una hermosísima crisocola 💚",
+  "lore": "",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "April 22, 2025",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/DIv-CNNssVC/",
+  "images": [
+   {
+    "src": "/piezas/anillo-crisocola-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "slug": "dije-opalo-y-musgo",
+  "name": "Dije Ópalo y Musgo",
+  "type": "dije",
+  "stones": [
+   "Ópalo",
+   "Ágata musgosa"
+  ],
+  "collections": [
+   "opalos",
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Granulado (bolitas)",
+   "Detalles de alambre"
+  ],
+  "lead": "Dije de plata ley 950. Doble piedra, detalles de alambre, bolitas y efecto pavonado.\nÓpalo con iridiscencia (arriba)\nÁgata musgosa (abajo)",
+  "lore": "El ágata musgosa en realidad no es musgo ni técnicamente un ágata, pero los intrigantes patrones moteados de inclusiones de color crema, verde grisáceo y negro tienen una apariencia similar a la del musgo.\nLos hermosos tonos verdes que van desde el verde mar hasta el verde bosque oscuro parecen flotar en la piedra semitranslúcida 💚",
+  "price": 2249,
+  "status": "disponible",
+  "featured": true,
+  "date": "January 25, 2025",
+  "likes": 18,
+  "ig": "https://www.instagram.com/p/DFQY6D7v1KF/",
+  "images": [
+   {
+    "src": "/piezas/dije-opalo-y-musgo-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "slug": "dije-opalo-rosa-y-prehnita",
+  "name": "Dije Ópalo Rosa y Prehnita",
+  "type": "dije",
+  "stones": [
+   "Ópalo",
+   "Prehnita"
+  ],
+  "collections": [
+   "opalos",
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Granulado (bolitas)",
+   "Detalles de alambre"
+  ],
+  "lead": "Dije de plata ley 950. Doble piedra, detalles de alambre, bolitas de plata y efecto pavonado.\nÓpalo rosa con iridiscencia (arriba)\nPrehnita con inclusiones de turmalina negra (abajo)\nQue puedo decir de estos dijes.. me enamoran ❤️",
+  "lore": "",
+  "price": 2249,
+  "status": "disponible",
+  "featured": false,
+  "date": "January 24, 2025",
+  "likes": 13,
+  "ig": "https://www.instagram.com/p/DFOOFtgyqSN/",
+  "images": [
+   {
+    "src": "/piezas/dije-opalo-rosa-y-prehnita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-opalo-rosa-y-prehnita-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-opalo-rosa-y-prehnita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-opalo-rosa-y-prehnita-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-opalo-rosa-y-prehnita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "slug": "anillo-ancho-turquesa",
+  "name": "Anillo Ancho Turquesa",
+  "type": "anillo",
+  "stones": [
+   "Turquesa"
+  ],
+  "collections": [
+   "turquesas"
+  ],
+  "silver": "950",
+  "size": "9",
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Granulado (bolitas)",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo de plata ley 950 en número 9. Anillo ancho, con detalles de alambre, bolitas de plata y efecto pavonado.\nPiedra: turquesa 💚",
+  "lore": "",
+  "price": 1449,
+  "status": "disponible",
+  "featured": true,
+  "date": "January 24, 2025",
+  "likes": 16,
+  "ig": "https://www.instagram.com/p/DFOJneVS8BL/",
+  "images": [
+   {
+    "src": "/piezas/anillo-ancho-turquesa-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-ancho-turquesa-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-ancho-turquesa-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-ancho-turquesa-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-ancho-turquesa-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "slug": "anillo-amonite-negro",
+  "name": "Anillo Amonite Negro",
+  "type": "anillo",
+  "stones": [
+   "Amonite"
+  ],
+  "collections": [
+   "fosiles"
+  ],
+  "silver": "950",
+  "size": "7",
+  "adjustable": false,
+  "techniques": [
+   "Hojas a mano"
+  ],
+  "lead": "Anillo de plata ley 950, liso con detalles de hojitas, en talla 7\nCon un bonito fósil de amonite negro 🖤",
+  "lore": "Los amonites eran animales marinos con una concha externa enroscada similar a la del nautilus moderno, los primeros aparecieron hace unos 400 millones de años ✨",
+  "price": 1499,
+  "status": "disponible",
+  "featured": false,
+  "date": "January 24, 2025",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/DFODMBtSDUZ/",
+  "images": [
+   {
+    "src": "/piezas/anillo-amonite-negro-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amonite-negro-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amonite-negro-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amonite-negro-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amonite-negro-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "slug": "anillo-agata-dendritica",
+  "name": "Anillo Ágata Dendrítica",
+  "type": "anillo",
+  "stones": [
+   "Ágata dendrítica"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata ley 950\nPiedra: ágata dendritica",
+  "lore": "La ágata dendritica es una variedad de cuarzo microcristalino y se considera una piedra de conexión con la naturaleza.\nEs una piedra de color blanco lechoso con inclusiones de óxido de hierro y manganeso que forman dibujos parecidos a árboles o helechos.",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "January 19, 2025",
+  "likes": 9,
+  "ig": "https://www.instagram.com/p/DFCS4EBMX6s/",
+  "images": [
+   {
+    "src": "/piezas/anillo-agata-dendritica-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-agata-dendritica-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-agata-dendritica-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-agata-dendritica-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-agata-dendritica-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "slug": "anillo-malaquita-hojas",
+  "name": "Anillo Malaquita Hojas",
+  "type": "anillo",
+  "stones": [
+   "Malaquita"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": "8",
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Hojas a mano",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo de plata ley 950 en número 8.\nDetalles de alambre y hojas, polvo de plata y efecto pavonado.\nPiedra: Malaquita",
+  "lore": "",
+  "price": 1149,
+  "status": "disponible",
+  "featured": false,
+  "date": "January 19, 2025",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/DFBuY3atsNp/",
+  "images": [
+   {
+    "src": "/piezas/anillo-malaquita-hojas-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-malaquita-hojas-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-malaquita-hojas-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-malaquita-hojas-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-malaquita-hojas-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "slug": "anillo-turquesa-amorfa",
+  "name": "Anillo Turquesa Amorfa",
+  "type": "anillo",
+  "stones": [
+   "Turquesa"
+  ],
+  "collections": [
+   "turquesas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Detalles de alambre"
+  ],
+  "lead": "Turquesa amorfa y el proceso.\nAnillo de plata ley 950. Efecto polvo de plata, detalles de alambre y pavonado.\nPiedra: turquesa amorfa 💚🩵💚",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": true,
+  "date": "December 9, 2024",
+  "likes": 4,
+  "ig": "https://www.instagram.com/p/DDXLMDCRydF/",
+  "images": [
+   {
+    "src": "/piezas/anillo-turquesa-amorfa-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-amorfa-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-amorfa-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-amorfa-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-amorfa-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "slug": "anillo-ancho-piedra-luna",
+  "name": "Anillo Ancho Piedra Luna",
+  "type": "anillo",
+  "stones": [
+   "Labradorita blanca"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "925",
+  "size": "4-5",
+  "adjustable": true,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Granulado (bolitas)",
+   "Ajustable"
+  ],
+  "lead": "Anillo ancho de plata ley 925, ajustable en número 4-5 con detalles de bolitas, efecto pavonado y polvo de plata.",
+  "lore": "Piedra: labradorita blanca 🤍",
+  "price": 1449,
+  "status": "vendido",
+  "featured": false,
+  "date": "November 11, 2024",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/DCPBRIpxMVY/",
+  "images": [
+   {
+    "src": "/piezas/anillo-ancho-piedra-luna-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "slug": "anillo-geoda-de-agata",
+  "name": "Anillo Geoda de Ágata",
+  "type": "anillo",
+  "stones": [
+   "Ágata musgosa"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Doble aro"
+  ],
+  "lead": "Anillo de plata ley 950, doble aro.\nPiedra: Geoda de ágata musgosa que hermosa y rara ágata ❤️",
+  "lore": "",
+  "price": 1449,
+  "status": "vendido",
+  "featured": false,
+  "date": "October 9, 2024",
+  "likes": 10,
+  "ig": "https://www.instagram.com/p/DA7tDlJOR2F/",
+  "images": [
+   {
+    "src": "/piezas/anillo-geoda-de-agata-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "slug": "anillo-granate-facetado",
+  "name": "Anillo Granate Facetado",
+  "type": "anillo",
+  "stones": [
+   "Granate"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo de plata ley 950.\nDetalles de alambre, polvo de plata y efecto pavonado.\nPiedra: Granate facetado",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "September 28, 2024",
+  "likes": 18,
+  "ig": "https://www.instagram.com/p/DAddUzGxY3Zwt1IXDhxm7sZqy4EEEmy0y8Wqao0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-granate-facetado-0.webp",
+    "w": 1080,
+    "h": 1079
+   },
+   {
+    "src": "/piezas/anillo-granate-facetado-1.webp",
+    "w": 1080,
+    "h": 1079
+   },
+   {
+    "src": "/piezas/anillo-granate-facetado-2.webp",
+    "w": 1080,
+    "h": 1079
+   },
+   {
+    "src": "/piezas/anillo-granate-facetado-3.webp",
+    "w": 1080,
+    "h": 1079
+   },
+   {
+    "src": "/piezas/anillo-granate-facetado-4.webp",
+    "w": 1080,
+    "h": 1079
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "slug": "anillo-gota-de-luna",
+  "name": "Anillo Gota de Luna",
+  "type": "anillo",
+  "stones": [
+   "Labradorita blanca"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Alambre entorchado",
+   "Granulado (bolitas)",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo sencillo de plata ley 950.\nDetalles de alambre entorchado y bolitas. Aro grueso.\nPiedra: Labradorita blanca en corte gota.",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "September 9, 2024",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/C_so0Z9ukie/",
+  "images": [
+   {
+    "src": "/piezas/anillo-gota-de-luna-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gota-de-luna-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gota-de-luna-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gota-de-luna-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gota-de-luna-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "slug": "dije-agata-musgosa",
+  "name": "Dije Ágata Musgosa",
+  "type": "dije",
+  "stones": [
+   "Ágata musgosa"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Dije de plata ley 950.\nPiedra Ágata Musgosa.",
+  "lore": "El ágata musgosa es un cuarzo microcristalino perteneciente a la familia de las calcedonias.\nExisten muchos tipos de ágata, la mayoría son bandeadas y se denominan en función a sus colores y dibujos.\nEl ágata musgosa es un tipo de ágata que no presenta bandas y se caracteriza por sus inclusiones de clorita verde, de óxido de hierro y de manganeso, que recuerdan a plantas o musgos 💚\nEl ágata musgosa se considera una piedra fresca y optimista. Es conocida por su conexión con la naturaleza. Fomenta la comunicación y la expresión, favorece la autoconfianza y el equilibrio emocional.",
+  "price": 1349,
+  "status": "vendido",
+  "featured": false,
+  "date": "July 4, 2024",
+  "likes": 13,
+  "ig": "https://www.instagram.com/p/C9ASo6FOZpewCdfwEjcXKV0pGXyodqAsX1oIKI0/",
+  "images": [
+   {
+    "src": "/piezas/dije-agata-musgosa-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-agata-musgosa-1.webp",
+    "w": 1080,
+    "h": 1079
+   },
+   {
+    "src": "/piezas/dije-agata-musgosa-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-agata-musgosa-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/dije-agata-musgosa-4.webp",
+    "w": 1080,
+    "h": 1080
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "slug": "anillo-rubi-estrella",
+  "name": "Anillo Rubí Estrella",
+  "type": "anillo",
+  "stones": [
+   "Rubí"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo artesanal de plata ley 950 con detalles de alambre y efecto pavonado.\nPiedra: Rubí Estrella",
+  "lore": "Esta piedra es una rara variedad de rubí que presenta asterismo; una estrella de seis rayos que brilla sobre la superficie de la piedra cuando se mueve.\nEl efecto estrella se debe a las inclusiones de rutilo alineadas en forma de agujas. Es el rutilo el responsable de su brillo sedoso.\n\njoyeria",
+  "price": 1499,
+  "status": "vendido",
+  "featured": false,
+  "date": "April 9, 2024",
+  "likes": 14,
+  "ig": "https://www.instagram.com/p/C5j0Vy5rwDRLE_ntPwfttfM0PlyZuHAq84AedM0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-rubi-estrella-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-rubi-estrella-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-rubi-estrella-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-rubi-estrella-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-rubi-estrella-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "slug": "anillo-crisoprasa",
+  "name": "Anillo Crisoprasa",
+  "type": "anillo",
+  "stones": [
+   "Crisoprasa"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": "8",
+  "adjustable": false,
+  "techniques": [
+   "Granulado (bolitas)",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo artesanal en número 8. Con detalles de alambre y bolitas de plata.\nPiedra: Crisoprasa",
+  "lore": "La Crisoprasa es una piedra de la familia del cuarzo, una variedad de la calcedonia.\n\nSu bonito color verde nos recuerda a la primavera y a la calma.\nLa Crisoprasa es la piedra de la creatividad, se considera una piedra de apertura y enfoque.\nFomenta el coraje para conectar con nuestra propia verdad.\nÚtil para afrontar cambios y desapegos.",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "March 27, 2024",
+  "likes": 9,
+  "ig": "https://www.instagram.com/p/C5Ck0QjrWM5IE3Lb_Tvu38jV6B9X4vXTTqecPI0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-crisoprasa-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-crisoprasa-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-crisoprasa-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-crisoprasa-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-crisoprasa-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "slug": "anillo-opalo-cantera",
+  "name": "Anillo Ópalo Cantera",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": "9",
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo sencillo de plata ley 950 en número 9.\nLa piedra es un bonito Ópalo con cantera con iridiscencia en el sol o a la luz ✨",
+  "lore": "",
+  "price": 1199,
+  "status": "vendido",
+  "featured": false,
+  "date": "March 15, 2024",
+  "likes": 10,
+  "ig": "https://www.instagram.com/p/C4jYU1dLUlAVVXgOzurlyYn_UpNIW7wnXXpVe40/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-cantera-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-cantera-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-cantera-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-cantera-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-cantera-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "slug": "anillo-gota-de-cantera",
+  "name": "Anillo Gota de Cantera",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Aro abierto"
+  ],
+  "lead": "Anillo de plata ley 950 con aro abierto\nPiedra: gota de ópalo con cantera",
+  "lore": "",
+  "price": 1499,
+  "status": "vendido",
+  "featured": false,
+  "date": "March 13, 2024",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/C4fDr1POeLgHHc04tpJ39m7EU2WpFdiAjBdQWo0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-gota-de-cantera-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gota-de-cantera-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gota-de-cantera-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gota-de-cantera-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gota-de-cantera-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "slug": "anillo-gotita-de-opalo",
+  "name": "Anillo Gotita de Ópalo",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Gotita de Ópalo con iridiscencia ✨\nAnillo sencillo de plata ley 950",
+  "lore": "",
+  "price": 1199,
+  "status": "vendido",
+  "featured": false,
+  "date": "March 12, 2024",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/C4cL1f4sbsSxsobTve6ISbSvPoG-lR-T_373pQ0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-gotita-de-opalo-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gotita-de-opalo-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gotita-de-opalo-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gotita-de-opalo-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-gotita-de-opalo-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "slug": "anillo-agata-negra",
+  "name": "Anillo Ágata Negra",
+  "type": "anillo",
+  "stones": [
+   "Ágata negra"
+  ],
+  "collections": [
+   "fosiles"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Aro abierto"
+  ],
+  "lead": "Anillo de plata ley 925 con aro abierto.\nPiedra: Ágata negra.",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "March 12, 2024",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/C4bj1vpLHO4LCiXa3PxLkpy41SZe3ojnxJ6wU40/",
+  "images": [
+   {
+    "src": "/piezas/anillo-agata-negra-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-agata-negra-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-agata-negra-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-agata-negra-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-agata-negra-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "slug": "anillo-turquesa-y-bolitas",
+  "name": "Anillo Turquesa y Bolitas",
+  "type": "anillo",
+  "stones": [
+   "Turquesa"
+  ],
+  "collections": [
+   "turquesas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Granulado (bolitas)"
+  ],
+  "lead": "Anillo liso de plata ley 950 con detalles de bolitas en plata y una preciosisima turquesa 💚🩵",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "March 10, 2024",
+  "likes": 5,
+  "ig": "https://www.instagram.com/p/C4V6l3rLqdOEyISKdsZjfpFmqhP4CExC9bh8DU0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-turquesa-y-bolitas-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-y-bolitas-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-y-bolitas-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-y-bolitas-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-y-bolitas-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "slug": "anillo-ancho-opalo-paisaje",
+  "name": "Anillo Ancho Ópalo Paisaje",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": "10",
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado"
+  ],
+  "lead": "Anillo ancho de plata ley 950 con polvo de plata y efecto pavonado, en talla 10\nCon un hermoso Ópalo con paisaje e iridiscencia ✨",
+  "lore": "",
+  "price": 1799,
+  "status": "vendido",
+  "featured": true,
+  "date": "March 5, 2024",
+  "likes": 9,
+  "ig": "https://www.instagram.com/p/C4JynNtL18Vz0kA_puIY23Iecm0L1QIPZOT7Fc0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-ancho-opalo-paisaje-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-ancho-opalo-paisaje-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-ancho-opalo-paisaje-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-ancho-opalo-paisaje-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-ancho-opalo-paisaje-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "slug": "anillo-peridoto-hojitas",
+  "name": "Anillo Peridoto Hojitas",
+  "type": "anillo",
+  "stones": [
+   "Peridoto"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Efecto pavonado",
+   "Granulado (bolitas)",
+   "Hojas a mano",
+   "Aro abierto"
+  ],
+  "lead": "Anillo de plata ley 950 con detalles de hojitas,  bolitas, aro abierto y efecto pavonado.\nPiedra Peridoto",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": true,
+  "date": "February 24, 2024",
+  "likes": 22,
+  "ig": "https://www.instagram.com/p/C3vAXNAr6fx35Q8hbYJC-M44MjS6KRWmsVyFx40/",
+  "images": [
+   {
+    "src": "/piezas/anillo-peridoto-hojitas-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-peridoto-hojitas-1.webp",
+    "w": 1229,
+    "h": 1229
+   },
+   {
+    "src": "/piezas/anillo-peridoto-hojitas-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-peridoto-hojitas-3.webp",
+    "w": 1393,
+    "h": 1393
+   },
+   {
+    "src": "/piezas/anillo-peridoto-hojitas-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "slug": "anillo-opalo-cherry",
+  "name": "Anillo Ópalo Cherry",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": "10",
+  "adjustable": false,
+  "techniques": [
+   "Bisel",
+   "Aro abierto"
+  ],
+  "lead": "Anillo de plata ley 950 en número 10 con bisel y aro abierto\nPiedra: ópalo Cherry",
+  "lore": "",
+  "price": 1499,
+  "status": "vendido",
+  "featured": false,
+  "date": "February 23, 2024",
+  "likes": 10,
+  "ig": "https://www.instagram.com/p/C3t-mo8MD3o69Rl3B4L35Tc29ivMT7m92PTErw0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-cherry-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-cherry-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-cherry-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-cherry-3.webp",
+    "w": 1345,
+    "h": 1345
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "slug": "anillo-jade-sencillo",
+  "name": "Anillo Jade Sencillo",
+  "type": "anillo",
+  "stones": [
+   "Jade"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo sencillo de plata ley 950.\nPiedra: Jade 💚",
+  "lore": "",
+  "price": 850,
+  "status": "vendido",
+  "featured": false,
+  "date": "February 23, 2024",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/C3t9suRMXPiynTTbaqo-6Y7PCkCWI7EMYb1uHA0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-jade-sencillo-0.webp",
+    "w": 1079,
+    "h": 1080
+   },
+   {
+    "src": "/piezas/anillo-jade-sencillo-1.webp",
+    "w": 1080,
+    "h": 1079
+   },
+   {
+    "src": "/piezas/anillo-jade-sencillo-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-sencillo-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-sencillo-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "slug": "anillo-lapislazuli",
+  "name": "Anillo Lapislázuli",
+  "type": "anillo",
+  "stones": [
+   "Lapislázuli"
+  ],
+  "collections": [
+   "violetas"
+  ],
+  "silver": "950",
+  "size": "10",
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo liso de plata ley 950 en número 10.\nPiedra: lapislázuli",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "February 23, 2024",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/C3t8il7r--Ri4G3zIyseTxAErz2orpefWG9gAc0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-lapislazuli-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-lapislazuli-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-lapislazuli-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-lapislazuli-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-lapislazuli-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "slug": "anillo-peridoto-pavonado",
+  "name": "Anillo Peridoto Pavonado",
+  "type": "anillo",
+  "stones": [
+   "Peridoto"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": "10",
+  "adjustable": false,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo de plata ley 950 en número 10.\nDetalles de alambre, efecto pavonado y polvo de plata.\nPiedra: Peridoto 💚",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "February 12, 2024",
+  "likes": 9,
+  "ig": "https://www.instagram.com/p/C3P5qclLdrcuyjxSHnmkVYsGQZztVrOesJ6FRg0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-peridoto-pavonado-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-peridoto-pavonado-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-peridoto-pavonado-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-peridoto-pavonado-3.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "slug": "anillo-galaxia",
+  "name": "Anillo Galaxia",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": "6-7.5",
+  "adjustable": true,
+  "techniques": [
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Ajustable",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo ajustable para mujer talla 6 a la 7.5.\nDetalles de alambre en diferentes diseños, polvo de plata y efecto pavonado. Hecho a mano.\nCon un precioso ópalo con cantera que tiene una iridiscencia parecida a una galaxia 🌌",
+  "lore": "Glorioso ✨",
+  "price": 1499,
+  "status": "vendido",
+  "featured": true,
+  "date": "February 7, 2024",
+  "likes": 13,
+  "ig": "https://www.instagram.com/p/C3D0y8wOms2I3vgndMsTF0_DUf2p-1qmghEcKo0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-galaxia-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "slug": "anillo-opalo-de-fuego",
+  "name": "Anillo Ópalo de Fuego",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": "5.5-7",
+  "adjustable": true,
+  "techniques": [
+   "Alambre entorchado",
+   "Efecto pavonado",
+   "Ajustable",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo ajustable para mujer en medida 5.5  a la  7.",
+  "lore": "Detalles de alambre.\nAlambre entorchado y cuadrado al contorno del anillo y efecto pavonado.\nCon un hermoso Ópalo de fuego 🔥\n\nDisponible ☺️",
+  "price": 1799,
+  "status": "vendido",
+  "featured": true,
+  "date": "February 6, 2024",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/C3Aq8gqLLFf3OT7IgZCxDfsd0oykh1zVYWfwh00/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-de-fuego-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "slug": "anillo-jade-doble-bisel",
+  "name": "Anillo Jade Doble Bisel",
+  "type": "anillo",
+  "stones": [
+   "Jade"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Bisel"
+  ],
+  "lead": "Anillo de plata ley 950, doble bisel y detalles hechos a mano.\nPiedra: JADE",
+  "lore": "El jade es un mineral cuyo nombre científico es \"jadeíta\" y procede de las montañas de Guatemala, donde se descubrió hace más de 3.000 años. Los principales tipos de roca de la Piedra de Jade son la Nefrita y la Jadeíta.\nEl valle de Montagua de Guatemala es una de las fuentes principales de la piedra en la región.\n\nCulturas tan distintas y distantes como la de China y Mesoamérica quedaron unidas desde la antigüedad por esta piedra preciosa llena de simbolismo y características físicas sobresalientes.\nDebido a su color verde, se asociaba con la vida, el agua, la vegetación (especialmente brotes de maíz) y la regeneración.\nLa rareza, dureza, llamativo color verde y el lustre pulido de la piedra eran todas razones por las cuales fue altamente valorada a través de la historia de Mesoamérica.\n\nComo sucedió en la cultura china antigua, en la maya se colocaban sobre los cuerpos de los nobles y gobernantes fallecidos máscaras y objetos de jade para garantizarles la eternidad.\n\nMéxico cuenta con ejemplos sobresalientes de diseños de jade. En el estado de Campeche, en el sureste del país, se ubica en medio de la selva la zona arqueológica de Calakmul. En varios entierros de la zona se hallaron máscaras de jade, que destacan por las expresiones humanas que les otorgaron sus creadores.\n\nLa zona arqueológica maya de Palenque, en el estado mexicano de Chiapas, es otro sitio destacado por su arquitectura, pero también por los objetos de jade que se han descubierto en las tumbas de importantes personajes mayas.\n\nPor ejemplo, en el Templo de las Inscripciones se halló la tumba de K'inich Janahb' Pakal, un importante gobernante de la ciudad. A su deceso se le colocó una máscara, cuyo diseño a base de mosaicos de jade destaca por su fuerte carácter humano. Además, en su sarcófago se hallaron 1.042 objetos de la piedra verde.\nPor eso es considerado uno de los vestigios funerarios más importantes de Mesoamérica.\n\nEsta piedra mejora el espíritu y la creatividad al estimular el chakra del corazón.",
+  "price": 1449,
+  "status": "vendido",
+  "featured": false,
+  "date": "January 25, 2024",
+  "likes": 13,
+  "ig": "https://www.instagram.com/p/C2hyCNGri1E9uZ8iSS2hb0vf5rR5O7dzMVbvDo0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-jade-doble-bisel-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-doble-bisel-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-doble-bisel-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-doble-bisel-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-jade-doble-bisel-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "slug": "anillo-turquesa-entorchado",
+  "name": "Anillo Turquesa Entorchado",
+  "type": "anillo",
+  "stones": [
+   "Turquesa"
+  ],
+  "collections": [
+   "turquesas"
+  ],
+  "silver": "950",
+  "size": "9-12",
+  "adjustable": true,
+  "techniques": [
+   "Alambre entorchado",
+   "Polvo de plata",
+   "Efecto pavonado",
+   "Ajustable",
+   "Detalles de alambre"
+  ],
+  "lead": "Anillo ajustable talla 9 -12 de plata Ley 950, con entorchado, alambre cuadrado, redondo, polvo de plata y efecto pavonado.\nCada detalle hecho a mano.\nCon una preciosisima turquesa 💚🩵",
+  "lore": "La turquesa es un fosfato de color azul verdoso, se encuentra en zonas de oxidación de yacimientos de cobre.\nLa turquesa es uno de los principales minerales azules asociados a la zona de la garganta. Favorece el equilibrio de la comunicación y la expresión.\nSu energía es suave y fresca, permite ver la belleza en todo.\nEn la antigüedad se utilizaba como amuleto.",
+  "price": 1449,
+  "status": "vendido",
+  "featured": true,
+  "date": "January 21, 2024",
+  "likes": 10,
+  "ig": "https://www.instagram.com/p/C2YAFwOORFD6kP-hFzClS4qdjMiDzLyWEB4WIc0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-turquesa-entorchado-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-entorchado-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-entorchado-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-entorchado-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-entorchado-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "slug": "anillo-peridoto-trenzado",
+  "name": "Anillo Peridoto Trenzado",
+  "type": "anillo",
+  "stones": [
+   "Peridoto"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": "10.5",
+  "adjustable": false,
+  "techniques": [
+   "Alambre trenzado",
+   "Efecto pavonado",
+   "Bisel"
+  ],
+  "lead": "Anillo de plata ley 950, bisel arriba y abajo, un trenzado hecho a mano y efecto pavonado en número 10.5\nPiedra: Peridoto",
+  "lore": "El peridoto es una variante de forsterita, tambien se le conoce como OLIVINO ya que es perteneciente al grupo de los olivinos con calidad de gema.\n\nEn la antigüedad se creyó que el peridoto fue un regalo de la Madre Naturaleza, para celebrar la creación anual de un mundo nuevo.\nLos líderes nacionales que públicamente usaron peridoto fueron considerados amables, justos y sabios.\n\nEl peridoto sana el alma y el ego herido, permite la entrada del amor.",
+  "price": 1449,
+  "status": "vendido",
+  "featured": false,
+  "date": "January 12, 2024",
+  "likes": 19,
+  "ig": "https://www.instagram.com/p/C2AevQNL1na-PIDPSXjegNjVUj2dZlMTHYjPwM0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-peridoto-trenzado-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-peridoto-trenzado-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-peridoto-trenzado-2.webp",
+    "w": 1387,
+    "h": 1387
+   },
+   {
+    "src": "/piezas/anillo-peridoto-trenzado-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-peridoto-trenzado-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "slug": "anillo-malaquita",
+  "name": "Anillo Malaquita",
+  "type": "anillo",
+  "stones": [
+   "Malaquita"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Malaquita 💚",
+  "lore": "Hay pocos minerales tan claramente reconocibles a simple vista cómo la malaquita, su color verde se debe a la presencia de cobre en su composición química.\nEsta piedra amplifica las energías positivas, desde la antigüedad se cree que tiene propiedades calmantes y ayuda a aliviar el estrés y la ansiedad.",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "January 7, 2024",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/C10zWSgrpl6/",
+  "images": [
+   {
+    "src": "/piezas/anillo-malaquita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-malaquita-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-malaquita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-malaquita-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-malaquita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "slug": "anillo-rubi-zoisita",
+  "name": "Anillo Rubí Zoisita",
+  "type": "anillo",
+  "stones": [
+   "Rubí zoisita"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "950",
+  "size": "8",
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Rubí Zoisita en plata Ley 950 en número 8",
+  "lore": "A esta roca también se la llama Zoisita sandía, anyolita o aniolita. Esta piedra espiritual fue descubierta en el distrito de Mundarara, cerca de Longido, en Tanzania, a mediados de la década de 1950.\n\nEs una piedra energizante y potencia el valor y la fuerza interior. También está estrechamente relacionado con las habilidades psíquicas, como los viajes astrales y la regresión a vidas pasadas. Su nombre, anyolita, proviene de la palabra maasai para designar el color verde, anyoli.",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "January 7, 2024",
+  "likes": 12,
+  "ig": "https://www.instagram.com/p/C10cu1_rFDPiSuKGbECbiDp56YD6ovQfMPL_uQ0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-rubi-zoisita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-rubi-zoisita-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-rubi-zoisita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-rubi-zoisita-3.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "slug": "anillo-lapislazuli-oval",
+  "name": "Anillo Lapislázuli Oval",
+  "type": "anillo",
+  "stones": [
+   "Lapislázuli"
+  ],
+  "collections": [
+   "violetas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Lapislázuli 💙",
+  "lore": "El lapislázuli se extrae desde el siglo VII AC, haciendo de ella una piedra con larga historia.\n\nDebido a su azul, los egipcios eran devotos a esta piedra dado que el lapislázuli se asemeja al cielo nocturno.\nEs considerada una roca, y no un mineral debido a su composición que está basada en silicato cálcico, quien le da su característico color azul; la calcita y la wollastonita aportan una tonalidad gris o blanquecina; y la pirita le otorga los matices dorados.\n\nDurante la Edad Media era utilizada como un pigmento por los pintores y por los modistas para teñir la ropa y pintar lienzos 🎨\n\nEl lapizlazuli se recomienda para pensar racionalmente, despierta la mente hacia una nueva conciencia superior y se usa para meditar.",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "January 3, 2024",
+  "likes": 10,
+  "ig": "https://www.instagram.com/p/C1qO2vMrNm4q_K88utYNPHBP0g9AmPh2s84ChM0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-lapislazuli-oval-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-lapislazuli-oval-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-lapislazuli-oval-2.webp",
+    "w": 1385,
+    "h": 1385
+   },
+   {
+    "src": "/piezas/anillo-lapislazuli-oval-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-lapislazuli-oval-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "slug": "anillo-labradorita",
+  "name": "Anillo Labradorita",
+  "type": "anillo",
+  "stones": [
+   "Labradorita"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": "8",
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata ley 950 en número 8 con una hermosa Labradorita.\nDiseño disponible ✨",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "January 2, 2024",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/C1n8BVVMGk8jyqvkJDdOcdhUJxB2zOg7GyKsRY0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-labradorita-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-1.webp",
+    "w": 1079,
+    "h": 1080
+   },
+   {
+    "src": "/piezas/anillo-labradorita-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "slug": "anillo-turquesa-sutil",
+  "name": "Anillo Turquesa Sutil",
+  "type": "anillo",
+  "stones": [
+   "Turquesa"
+  ],
+  "collections": [
+   "turquesas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata ley 950\nPiedra: Turquesa",
+  "lore": "La turquesa tiene un tono azul verdoso muy característico.\nDe hecho, el color que suele representarla lleva su nombre, el turquesa.\nEl color azul es atribuido a cobre mientras que el verde puede ser resultado de impurezas de hierro o deshidratación.\nEs una piedra sanadora, en la antigüedad se utilizaba como amuleto.\nEs la piedra de la alegría, permite ver belleza en todo, estimula el corazón y la garganta, además brinda protección.\nRelacionada con el chakra de la garganta (5°)",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "December 17, 2023",
+  "likes": 12,
+  "ig": "https://www.instagram.com/p/C09YzjJrdTGIzSo9dffQuEv_t5GSGsU-AtcOUU0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-turquesa-sutil-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-sutil-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-turquesa-sutil-2.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "slug": "anillo-opalo-negro",
+  "name": "Anillo Ópalo Negro",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Alambre entorchado",
+   "Hojas a mano",
+   "Bisel"
+  ],
+  "lead": "Anillo de plata ley 950 con entorchado, bisel y unas hojitas echas a mano.\nPiedra: ópalo negro\nDiseño para hombre.",
+  "lore": "El ópalo negro es raro debido al vivo contraste de color de la piedra entre el tono oscuro del cuerpo y los destellos de su iridiscencia ✨\n\nSin duda una piedra única 🖤",
+  "price": 1799,
+  "status": "vendido",
+  "featured": false,
+  "date": "December 16, 2023",
+  "likes": 17,
+  "ig": "https://www.instagram.com/p/C07PxMdrU7RPcrUfD7oiwUI__4m0Mpel09OeV80/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-negro-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "slug": "anillo-fuego-mexicano",
+  "name": "Anillo Fuego Mexicano",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata ley 950\nÓpalo de fuego mexicano con paisaje 🔥",
+  "lore": "El ópalo de fuego se considera una piedra de poder personal. Potencia el fuego interno y amplifica la energía. Ayuda a soltar el pasado y proporciona protección en situaciones peligrosas.\nAyuda en los negocios y favorece los cambios y el progreso.",
+  "price": 1499,
+  "status": "vendido",
+  "featured": false,
+  "date": "December 15, 2023",
+  "likes": 18,
+  "ig": "https://www.instagram.com/p/C05pcn0sVBdu-ZxRbsld-PLW2qmGni6DSP_uoY0/",
+  "images": [
+   {
+    "src": "/piezas/anillo-fuego-mexicano-0.webp",
+    "w": 640,
+    "h": 640
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "slug": "anillo-opalo-y-bolitas",
+  "name": "Anillo Ópalo y Bolitas",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [
+   "Granulado (bolitas)"
+  ],
+  "lead": "Un Ópalo más con bonita iridiscencia ✨🌈",
+  "lore": "Anillo de plata ley 950 con bolitas de plata\nPiedra: Ópalo",
+  "price": 1499,
+  "status": "vendido",
+  "featured": false,
+  "date": "December 8, 2023",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/C0nVOhrL6CP/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-y-bolitas-0.webp",
+    "w": 1231,
+    "h": 1231
+   },
+   {
+    "src": "/piezas/anillo-opalo-y-bolitas-1.webp",
+    "w": 1190,
+    "h": 1190
+   },
+   {
+    "src": "/piezas/anillo-opalo-y-bolitas-2.webp",
+    "w": 1071,
+    "h": 1071
+   },
+   {
+    "src": "/piezas/anillo-opalo-y-bolitas-3.webp",
+    "w": 1200,
+    "h": 1200
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "slug": "anillo-opalo-delicado",
+  "name": "Anillo Ópalo Delicado",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Para los amantes de lo sencillo, delicado y sutil ✨",
+  "lore": "Anillo de plata ley 950\nPiedra: Ópalo",
+  "price": 1199,
+  "status": "vendido",
+  "featured": false,
+  "date": "December 8, 2023",
+  "likes": 9,
+  "ig": "https://www.instagram.com/p/C0nO7OmLXR3Y38XSmQpKWPhc62s8HJ6-flXF840/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-delicado-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-delicado-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-delicado-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-opalo-delicado-3.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "slug": "anillo-labradorita-mistica",
+  "name": "Anillo Labradorita Mística",
+  "type": "anillo",
+  "stones": [
+   "Labradorita"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata Ley 950\nPiedra: Labradorita.",
+  "lore": "En apariencia feo, el encanto de este mineral está cuando lo giramos para observarlo desde la posición adecuada hasta que destella su brillante iridiscencia lo que algunos denominan labradorescencia.\nLa labradorita se considera una piedra de transformación y protección. Se le atribuyen qualidades místicas y contemplativas. Favorece la apertura de conciencia y la estimulación de la intuición. La labradorita potencia la confianza en uno mismo y en la vida, calma la mente y fortalece el cuerpo y el aura.\n\nSigan mi página @moving.m.hands",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "November 26, 2023",
+  "likes": 12,
+  "ig": "https://www.instagram.com/p/C0IaGE9r-VB/",
+  "images": [
+   {
+    "src": "/piezas/anillo-labradorita-mistica-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-mistica-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-mistica-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-mistica-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-labradorita-mistica-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "slug": "anillos-piedra-luna",
+  "name": "Anillos Piedra Luna",
+  "type": "anillo",
+  "stones": [
+   "Labradorita blanca"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Piedra Luna corte gota!\nAnillos de plata Ley 950.",
+  "lore": "",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "November 15, 2023",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/CzrxESVrzFX/",
+  "images": [
+   {
+    "src": "/piezas/anillos-piedra-luna-0.webp",
+    "w": 1089,
+    "h": 1089
+   },
+   {
+    "src": "/piezas/anillos-piedra-luna-1.webp",
+    "w": 959,
+    "h": 959
+   },
+   {
+    "src": "/piezas/anillos-piedra-luna-2.webp",
+    "w": 735,
+    "h": 735
+   },
+   {
+    "src": "/piezas/anillos-piedra-luna-3.webp",
+    "w": 1080,
+    "h": 1079
+   },
+   {
+    "src": "/piezas/anillos-piedra-luna-4.webp",
+    "w": 1080,
+    "h": 1080
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "slug": "anillo-crisocola-entorchado",
+  "name": "Anillo Crisocola Entorchado",
+  "type": "anillo",
+  "stones": [
+   "Crisocola"
+  ],
+  "collections": [
+   "verdes"
+  ],
+  "silver": "950",
+  "size": "6.5",
+  "adjustable": false,
+  "techniques": [
+   "Alambre entorchado"
+  ],
+  "lead": "Anillo de plata ley 950, con entorchado.\nPiedra: Crisocola\nDisponible en medida 6.5",
+  "lore": "Piedra de las emociones, facilita la comunicación que viene del corazón.\n\nSe dice que Cleopatra siempre llevaba consigo un extracto de la piedra crisocola durante sus viajes, ya que se creía que tenía las virtudes de apaciguar el comportamiento violento.",
+  "price": 1449,
+  "status": "vendido",
+  "featured": false,
+  "date": "November 9, 2023",
+  "likes": 5,
+  "ig": "https://www.instagram.com/p/CzdBtt6MydW/",
+  "images": [
+   {
+    "src": "/piezas/anillo-crisocola-entorchado-0.webp",
+    "w": 1269,
+    "h": 1269
+   },
+   {
+    "src": "/piezas/anillo-crisocola-entorchado-1.webp",
+    "w": 1079,
+    "h": 1080
+   },
+   {
+    "src": "/piezas/anillo-crisocola-entorchado-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-crisocola-entorchado-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-crisocola-entorchado-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "slug": "anillo-amatista",
+  "name": "Anillo Amatista",
+  "type": "anillo",
+  "stones": [
+   "Amatista"
+  ],
+  "collections": [
+   "violetas"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo liso de plata ley. 950\nPiedra: Amatista.",
+  "lore": "La amatista es una variedad macrocristalina del cuarzo.\nSu color violeta característico puede ser más o menos intenso según la cantidad de Fierro que contenga.\nPiedra protectora, la amatista es una piedra que consuela el dolor y proporciona alivio en los momentos de angustia.\n\nAporta serenidad emocional, sentido común, potencia la motivación y la memoria.",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "October 21, 2023",
+  "likes": 10,
+  "ig": "https://www.instagram.com/p/Cyr101SL7eT/",
+  "images": [
+   {
+    "src": "/piezas/anillo-amatista-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amatista-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amatista-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-amatista-3.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "slug": "anillo-luna-liso",
+  "name": "Anillo Luna Liso",
+  "type": "anillo",
+  "stones": [
+   "Labradorita blanca"
+  ],
+  "collections": [
+   "lunares"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo liso de plata 950\nPiedra: Labradorita blanca o piedra de Luna.",
+  "lore": "Con un reflejo azul ondulante o flotante visible cuando la piedra es volteada delante de una fuente luminosa, a este efecto se le llama adularescencia.\n\nEsta piedra encierra los misterios femeninos al asociarse con el lado intuitivo de la mente. Favorece la apertura de conciencia y la estimulación de la intuición.\n\nPiedra espiritual, estimula el proceso de crecimiento interior, pues brinda calma, control, balance, compasión y paz 🤍",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "October 21, 2023",
+  "likes": 7,
+  "ig": "https://www.instagram.com/p/Cyry6TjrlOx/",
+  "images": [
+   {
+    "src": "/piezas/anillo-luna-liso-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-luna-liso-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-luna-liso-2.webp",
+    "w": 1337,
+    "h": 1337
+   },
+   {
+    "src": "/piezas/anillo-luna-liso-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-luna-liso-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "slug": "anillo-opalo-de-cantera",
+  "name": "Anillo Ópalo de Cantera",
+  "type": "anillo",
+  "stones": [
+   "Ópalo"
+  ],
+  "collections": [
+   "opalos"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata Ley 950\nPiedra: ópalo con cantera",
+  "lore": "El Ópalo, más que ninguna otra piedra preciosa, es único.\n\nNinguna otra piedra tiene un folclore tan rico y variado.\nEs la única piedra preciosa que se conoce que puede reflectar los rayos de luz y transformarlos en los diversos colores del arcoíris, una cualidad impresionante.\n\nAmamos los ópalos ✨\n\njewel\n\n.",
+  "price": 1499,
+  "status": "vendido",
+  "featured": false,
+  "date": "September 30, 2023",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/Cx1S_ESLDGd/",
+  "images": [
+   {
+    "src": "/piezas/anillo-opalo-de-cantera-0.webp",
+    "w": 1080,
+    "h": 1349
+   },
+   {
+    "src": "/piezas/anillo-opalo-de-cantera-1.webp",
+    "w": 720,
+    "h": 900
+   },
+   {
+    "src": "/piezas/anillo-opalo-de-cantera-2.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "/piezas/anillo-opalo-de-cantera-3.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "/piezas/anillo-opalo-de-cantera-4.webp",
+    "w": 1080,
+    "h": 1350
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "slug": "anillo-cuarzo-rosa",
+  "name": "Anillo Cuarzo Rosa",
+  "type": "anillo",
+  "stones": [
+   "Cuarzo rosa"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata ley 950\nCuarzo rosa\nEl cuarzo rosa estimula el corazón. No solo el fisico sino el sentimental.\nAbre el corazón al amor y al afecto, favorece la suavidad, la ternura y el amor.",
+  "lore": "Las tonalidades de rosa están relacionadas con los delicados sentimientos de amor incondicional; pero también es un color que tranquiliza la vista y alimenta el espíritu por eso cura la angustia emocional.\nEmocionalmente el cuarzo rosa es el mejor sanador.",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "September 28, 2023",
+  "likes": 10,
+  "ig": "https://www.instagram.com/p/CxwFi5nrQoa/",
+  "images": [
+   {
+    "src": "/piezas/anillo-cuarzo-rosa-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-cuarzo-rosa-1.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-cuarzo-rosa-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-cuarzo-rosa-3.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "slug": "anillo-granate-gota",
+  "name": "Anillo Granate Gota",
+  "type": "anillo",
+  "stones": [
+   "Granate"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "950",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata ley 950\nPiedra: Granate.",
+  "lore": "La variedad más conocida del granate es ciertamente la roja o rojo - púrpura (Granate Mozambique y Rodolita) sin embargo los granates pueden presentar una amplia gama de colores.\n\nProtagonista de muchas narraciones antiguas. Los vikingos usaban joyas con Granates como ornamentos fúnebres para iluminar a los difuntos en el recorrido hacia Walhalla, mientras los cruzados decoraban sus armaduras con esta gema para tener más coraje en la batalla. Antaño se creía que el granate curaba la melancolía y levantaba el ánimo.\nRelacionada con el chakra del corazón.\nElemento: tierra.",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "September 26, 2023",
+  "likes": 15,
+  "ig": "https://www.instagram.com/p/CxrU7ojLe_c/",
+  "images": [
+   {
+    "src": "/piezas/anillo-granate-gota-0.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-granate-gota-1.webp",
+    "w": 1079,
+    "h": 1080
+   },
+   {
+    "src": "/piezas/anillo-granate-gota-2.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-granate-gota-3.webp",
+    "w": 1400,
+    "h": 1400
+   },
+   {
+    "src": "/piezas/anillo-granate-gota-4.webp",
+    "w": 1400,
+    "h": 1400
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "slug": "anillo-granate-marquise",
+  "name": "Anillo Granate Marquise",
+  "type": "anillo",
+  "stones": [
+   "Granate"
+  ],
+  "collections": [
+   "fuego"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo de plata ley 925.\nPiedra:  granate.",
+  "lore": "Su nombre procede del latín granatum, y hace referencia al aspecto y color de algunos de ellos, semejantes a los granos de la fruta granada.\n\nEl granate simboliza la vida, la fuerza, la energía y la confianza.",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "August 18, 2023",
+  "likes": 11,
+  "ig": "https://www.instagram.com/p/CwG1wvarksJ/",
+  "images": [
+   {
+    "src": "/piezas/anillo-granate-marquise-0.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "/piezas/anillo-granate-marquise-1.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "/piezas/anillo-granate-marquise-2.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "/piezas/anillo-granate-marquise-3.webp",
+    "w": 1080,
+    "h": 1350
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "slug": "anillo-amatista-liso",
+  "name": "Anillo Amatista Liso",
+  "type": "anillo",
+  "stones": [
+   "Amatista"
+  ],
+  "collections": [
+   "violetas"
+  ],
+  "silver": "925",
+  "size": null,
+  "adjustable": false,
+  "techniques": [],
+  "lead": "Anillo liso de plata ley 925.\nPiedra Amatista 🟣",
+  "lore": "La Amatista es un cristal que transmite energia positiva, es buena para encontrar la calma personal y para sanar los malestares que perturban el ánimo. Piedra protectora.\nBuena también para la meditación ✨\n\nDiseño disponible en @moving.m.hands 💍",
+  "price": 1149,
+  "status": "vendido",
+  "featured": false,
+  "date": "August 13, 2023",
+  "likes": 8,
+  "ig": "https://www.instagram.com/p/Cv6FvDRr4Ka/",
+  "images": [
+   {
+    "src": "/piezas/anillo-amatista-liso-0.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "/piezas/anillo-amatista-liso-1.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "/piezas/anillo-amatista-liso-2.webp",
+    "w": 1080,
+    "h": 1351
+   },
+   {
+    "src": "/piezas/anillo-amatista-liso-3.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "/piezas/anillo-amatista-liso-4.webp",
+    "w": 1080,
+    "h": 1350
+   }
+  ]
+ }
+]
