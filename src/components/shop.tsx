@@ -39,19 +39,19 @@ export function Shop() {
   const list = useMemo(() => {
     let l = products.filter((p) =>
       (!tipo || p.type === tipo) && (!col || p.collections.includes(col)) &&
-      (estado === "todas" || p.status === estado) && (!fav || wish.includes(p.id)) &&
+      (estado === "todas" || (estado === "ahora" ? p.inWhatsappCatalog : p.status === estado)) && (!fav || wish.includes(p.id)) &&
       (!q || `${p.name} ${p.stones.join(" ")} ${p.lead}`.toLowerCase().includes(q.toLowerCase())));
     const dt = (s: string) => Date.parse(s) || 0;
     l = [...l].sort((a, b) =>
       orden === "queridas" ? (b.likes ?? 0) - (a.likes ?? 0) :
       orden === "precio-asc" ? a.price - b.price :
       orden === "precio-desc" ? b.price - a.price :
-      (a.status === b.status ? 0 : a.status === "disponible" ? -1 : 1) || dt(b.date) - dt(a.date));
+      (Number(b.inWhatsappCatalog) - Number(a.inWhatsappCatalog)) || (a.status === b.status ? 0 : a.status === "disponible" ? -1 : 1) || dt(b.date) - dt(a.date));
     return l;
   }, [tipo, col, estado, orden, fav, wish, q]);
 
-  const title = fav ? "Tus favoritas" : tipo ? { anillo: "Anillos", dije: "Dijes y amuletos", brazalete: "Brazaletes", otros: "Piezas especiales" }[tipo] : col ? COLLECTIONS[col]?.name : estado === "vendido" ? "Archivo de piezas" : "Todas las piezas";
-  const sub = col ? COLLECTIONS[col]?.blurb : estado === "vendido" ? "Piezas que ya encontraron dueño. ¿Te gusta alguna? Hacemos una similar con otra piedra." : "Anillos, dijes y brazaletes de plata forjados a mano con piedras naturales. Cada una es irrepetible.";
+  const title = fav ? "Tus favoritas" : tipo ? { anillo: "Anillos", dije: "Dijes y amuletos", brazalete: "Brazaletes", otros: "Piezas especiales" }[tipo] : col ? COLLECTIONS[col]?.name : estado === "vendido" ? "Archivo de piezas" : estado === "ahora" ? "Disponibles ahora" : "Todas las piezas";
+  const sub = col ? COLLECTIONS[col]?.blurb : estado === "ahora" ? "Piezas terminadas en el taller, con precio confirmado. Apártala por WhatsApp." : estado === "vendido" ? "Piezas que ya encontraron dueño. ¿Te gusta alguna? Hacemos una similar con otra piedra." : "Anillos, dijes y brazaletes de plata forjados a mano con piedras naturales. Cada una es irrepetible.";
 
   return (
     <>
@@ -78,7 +78,7 @@ export function Shop() {
         <div className="wrap flex flex-wrap items-center justify-between gap-x-3 gap-y-2.5 py-3">
           <button onClick={() => setFiltersOpen(true)} className="flex items-center gap-2 text-sm uppercase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M4 5h16l-6 8v6l-4-2v-4L4 5Z" /></svg>Filtros</button>
           <div className="no-scrollbar order-last flex w-full gap-2 overflow-x-auto sm:order-none sm:w-auto">
-            {[["todas", "Todas"], ["disponible", "Disponibles"], ["vendido", "Archivo"]].map(([k, l]) => (
+            {[["todas", "Todas"], ["ahora", "Disponibles ahora"], ["disponible", "Recientes"], ["vendido", "Archivo"]].map(([k, l]) => (
               <button key={k} onClick={() => set("estado", k === "todas" ? null : k)} className={`shrink-0 rounded-[3px] border px-3 py-1.5 text-[11px] uppercase tracking-wider transition ${estado === k ? "border-musgo bg-musgo text-hueso" : "border-black/15 hover:border-black/40"}`}>{l}</button>
             ))}
           </div>

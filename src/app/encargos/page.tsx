@@ -25,6 +25,7 @@ export default function EncargosPage() {
           <p className="lede reveal mt-6 text-salvia">Una piedra natural que eliges tú, una forma que dibujamos juntas y plata trabajada a mano. De 1 a 4 semanas.</p>
           <div className="reveal mx-auto mt-10 flex max-w-xs flex-col justify-center gap-3 sm:max-w-none sm:flex-row">
             <a href={waLink("Hola Metal Amorfo, quiero cotizar una pieza personalizada.")} target="_blank" rel="noopener" className="btn btn--light">Cotizar por WhatsApp</a>
+            <a href={SITE.catalog} target="_blank" rel="noopener" className="btn btn--outline">Ver catálogo en WhatsApp</a>
             <a href={SITE.dm} target="_blank" rel="noopener" className="btn btn--outline">Escribir por Instagram</a>
           </div>
         </div>

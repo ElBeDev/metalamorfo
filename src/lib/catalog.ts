@@ -17,6 +17,10 @@ export type Product = {
   lead: string;
   lore: string;
   price: number;
+  /** price taken from the WhatsApp Business catalog (vs. estimated) */
+  priceConfirmed: boolean;
+  /** currently listed in the WhatsApp Business catalog = available now */
+  inWhatsappCatalog: boolean;
   status: "disponible" | "vendido";
   featured: boolean;
   date: string;
@@ -47,6 +51,8 @@ export const COLLECTIONS: Record<string, { name: string; blurb: string }> = {
 
 export const fmt = (n: number) =>
   new Intl.NumberFormat("es-MX", { style: "currency", currency: "MXN", maximumFractionDigits: 0 }).format(n);
+
+export const availableNow = () => products.filter((p) => p.inWhatsappCatalog);
 
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
 

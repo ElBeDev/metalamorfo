@@ -34,6 +34,5 @@ python3 -I research/build_assets.py research .
 
 ## Pendiente (confirmar con la dueña)
 
-- Precios reales (los actuales son de referencia).
-- Número de WhatsApp en `src/lib/site.ts`.
+- Precios: 6 piezas tienen precio real (catálogo de WhatsApp); el resto son de referencia.
 - Qué piezas siguen disponibles.

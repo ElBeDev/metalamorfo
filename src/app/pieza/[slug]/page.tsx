@@ -57,7 +57,7 @@ export default async function PiezaPage({ params }: PageProps<"/pieza/[slug]">) 
           <div id="pgal" className="no-scrollbar -mx-[var(--gutter)] flex snap-x snap-mandatory gap-2 overflow-x-auto px-[var(--gutter)] sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-3 sm:overflow-visible sm:px-0">
             {gallery.map((im, i) => (
               <div key={im.src} className={`relative aspect-[4/5] w-[86vw] shrink-0 snap-center overflow-hidden rounded-[6px] bg-black/5 sm:w-auto ${p.images.length === 1 ? "sm:col-span-2 sm:aspect-[5/5]" : ""}`}>
-                {i === 0 && (sold ? <span className="badge badge--dark">Vendida</span> : <span className="badge"><Hammer size={11} className="mr-1 inline" />Pieza única</span>)}
+                {i === 0 && (p.inWhatsappCatalog ? <span className="badge badge--laton">Disponible ahora</span> : sold ? <span className="badge badge--dark">Vendida</span> : <span className="badge"><Hammer size={11} className="mr-1 inline" />Pieza única</span>)}
                 <Image src={im.src} alt={i === 0 ? `${p.name}, ${TYPE_LABEL[p.type].toLowerCase()} de plata con ${p.stones.join(" y ").toLowerCase()}` : `${p.name}, vista ${i + 1}`} fill priority={i === 0} sizes="(min-width:1024px) 30vw, 86vw" className="object-cover" />
               </div>
             ))}
@@ -76,10 +76,11 @@ export default async function PiezaPage({ params }: PageProps<"/pieza/[slug]">) 
             {p.stones.map((s) => (<Link key={s} href={`/piedras#${stoneSlug(s)}`} className="underline decoration-black/30 underline-offset-4 hover:decoration-black">{s}</Link>))}
           </p>
           <p className={`price mt-3 text-[1.6rem] ${sold ? "line-through opacity-50" : ""}`}>{fmt(p.price)}</p>
+          {!p.priceConfirmed && !sold && <p className="mt-1 text-[13px] opacity-55">Precio de referencia; te lo confirmamos al apartar.</p>}
 
           <div className="mt-6 flex gap-3 rounded-[6px] border border-black/10 bg-papel p-4 text-[15px]">
             <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-hueso"><Hammer size={18} /></span>
-            <p>{sold ? <><b className="font-medium">Esta pieza ya encontró dueño.</b> Podemos forjar una similar con otra piedra natural: ninguna será idéntica.</> : <><b className="font-medium">Pieza única, hecha a mano por Mandi.</b> Solo existe una. Te confirmamos disponibilidad y envío al apartarla.</>}</p>
+            <p>{p.inWhatsappCatalog ? <><b className="font-medium">Disponible ahora en el taller.</b> Pieza única, hecha a mano por Mandi y lista para enviarse.</> : sold ? <><b className="font-medium">Esta pieza ya encontró dueño.</b> Podemos forjar una similar con otra piedra natural: ninguna será idéntica.</> : <><b className="font-medium">Pieza única, hecha a mano por Mandi.</b> Solo existe una. Te confirmamos disponibilidad y envío al apartarla.</>}</p>
           </div>
 
           {p.type === "anillo" && (

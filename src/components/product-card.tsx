@@ -10,7 +10,7 @@ export function ProductCard({ p, dark = false, sizes = "(min-width:1024px) 25vw,
     <article className="card group relative">
       <Link href={`/pieza/${p.slug}`} className="block">
         <div className="card-media">
-          {sold ? <span className="badge badge--dark">Vendida<span className="max-sm:hidden"> · encarga una similar</span></span> : p.featured ? <span className="badge">Pieza única</span> : null}
+          {p.inWhatsappCatalog ? <span className="badge badge--laton">Disponible ahora</span> : sold ? <span className="badge badge--dark">Vendida<span className="max-sm:hidden"> · encarga una similar</span></span> : p.featured ? <span className="badge">Pieza única</span> : null}
           <Image src={a.src} alt={`${p.name}: ${TYPE_LABEL[p.type].toLowerCase()} de plata con ${p.stones.join(" y ").toLowerCase()}`} fill sizes={sizes} priority={priority} className={`object-cover ${sold ? "grayscale-[35%]" : ""}`} />
           {b && <Image src={b.src} alt="" fill sizes={sizes} className="alt object-cover" />}
         </div>

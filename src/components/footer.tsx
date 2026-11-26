@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site";
-import { Insta } from "./icons";
+import { Bag, Chat, Insta } from "./icons";
 
 const COLS = [
   { t: "Tienda", l: [["Todas las piezas", "/tienda"], ["Anillos", "/tienda?tipo=anillo"], ["Dijes y amuletos", "/tienda?tipo=dije"], ["Brazaletes", "/tienda?tipo=brazalete"], ["Archivo de piezas", "/tienda?estado=vendido"]] },
@@ -16,7 +16,11 @@ export function Footer() {
           <p className="display text-5xl leading-none">Metal<br />Amorfo</p>
           <p className="eyebrow mt-3 text-salvia">Joyería en plata · Hecha a mano en México</p>
           <p className="mt-6 max-w-xs text-salvia">Un tributo a la belleza indómita de la naturaleza. Cada pieza está trabajada artesanalmente, con un estilo rústico y texturas orgánicas.</p>
-          <a href={SITE.instagram} target="_blank" rel="noopener" className="mt-6 inline-flex items-center gap-2 uppercase"><Insta /> @metal_amorfo</a>
+          <div className="mt-6 flex flex-col items-start gap-2.5 uppercase">
+            <a href={SITE.instagram} target="_blank" rel="noopener" className="inline-flex items-center gap-2 hover:text-laton"><Insta /> @metal_amorfo</a>
+            <a href={SITE.whatsapp} target="_blank" rel="noopener" className="inline-flex items-center gap-2 hover:text-laton"><Chat /> {SITE.phone}</a>
+            <a href={SITE.catalog} target="_blank" rel="noopener" className="inline-flex items-center gap-2 hover:text-laton"><Bag /> Catálogo en WhatsApp</a>
+          </div>
         </div>
         <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
           {COLS.map((c) => (

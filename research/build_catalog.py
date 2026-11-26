@@ -60,6 +60,8 @@ P = {
   85: ("Anillo Gota de Luna", "anillo", ["Labradorita blanca"], False),
   87: ("Dije Ágata Musgosa", "dije", ["Ágata musgosa"], False),
   90: ("Anillo Rubí Estrella", "anillo", ["Rubí"], False),
+  89: ("Anillos Sencillos de Turquesa", "anillo", ["Turquesa"], True),
+  91: ("Anillo Labradorita Aro Abierto", "anillo", ["Labradorita"], True),
   92: ("Anillo Crisoprasa", "anillo", ["Crisoprasa"], False),
   97: ("Anillo Ópalo Cantera", "anillo", ["Ópalo"], False),
   98: ("Anillo Gota de Cantera", "anillo", ["Ópalo"], False),
@@ -79,6 +81,7 @@ P = {
   118: ("Anillo Peridoto Trenzado", "anillo", ["Peridoto"], False),
   119: ("Anillo Malaquita", "anillo", ["Malaquita"], False),
   120: ("Anillo Rubí Zoisita", "anillo", ["Rubí zoisita"], False),
+  121: ("Anillo Sencillo de Ámbar", "anillo", ["Ámbar"], True),
   122: ("Anillo Lapislázuli Oval", "anillo", ["Lapislázuli"], False),
   123: ("Anillo Labradorita", "anillo", ["Labradorita"], False),
   124: ("Anillo Turquesa Sutil", "anillo", ["Turquesa"], False),
@@ -96,6 +99,17 @@ P = {
   149: ("Anillo Granate Gota", "anillo", ["Granate"], False),
   153: ("Anillo Granate Marquise", "anillo", ["Granate"], False),
   155: ("Anillo Amatista Liso", "anillo", ["Amatista"], False),
+}
+
+# Real data from the WhatsApp Business catalog (wa.me/c/5214271677381), 2026-11-26.
+# idx -> (price MXN, catalog item index, catalog title)
+WA = {
+  115: (1700, 0, "Anillo Artesanal con turquesa"),
+  90:  (1600, 1, "Anillo Artesanal"),
+  118: (1500, 2, "Anillo Artesanal"),
+  91:  (950,  3, "Anillo con aro abierto"),
+  89:  (600,  4, "Anillos sencillos"),
+  121: (600,  5, "Anillo sencillo"),
 }
 
 TECH = [
@@ -120,14 +134,25 @@ GROUP = {
   "Amonite": "fosiles", "Obsidiana": "fosiles", "Ágata negra": "fosiles", "Andalucita": "fosiles",
 }
 
-# Placeholder MXN prices (to confirm with the owner)
+# Estimated MXN prices, calibrated on the real WhatsApp catalog:
+#   anillo sencillo $600 · anillo con piedra $950 · con detalle $1,500 · ancho/entorchado $1,600-1,700
+PREMIUM = ("Ópalo", "Moldavita", "Rubí", "Tanzanita", "Moissanita", "Amonite", "Rubí zoisita")
 def price(t, stones, text, featured):
-    base = {"anillo": 1150, "dije": 1350, "brazalete": 2450, "otros": 1650}[t]
-    if any(k in text for k in ["ancho", "lámina", "doble", "entorchad", "trenzad"]): base += 300
-    if len(stones) > 1: base += 250
-    if any(s in ("Ópalo", "Moldavita", "Rubí", "Tanzanita", "Moissanita", "Amonite") for s in stones): base += 350
-    if "sencillo" in text and t == "anillo": base -= 300
-    return int(round(base / 50.0) * 50 - 1 if base > 1000 else base)
+    detail = sum(k in text for k in ["alambre", "pavonad", "polvo de plata", "bolitas", "hojitas", "fundición", "entorchad", "trenzad"])
+    wide = any(k in text for k in ["ancho", "lámina", "doble", "entorchad", "trenzad"])
+    if t == "anillo":
+        base = 600 if ("sencillo" in text and detail == 0) else 950 if detail == 0 else 1500
+        if wide and detail: base = 1700
+    elif t == "dije":
+        base = 950 if detail == 0 else 1400
+        if len(stones) == 2: base = max(base, 1600)
+        if len(stones) >= 3: base = 1800
+    elif t == "brazalete":
+        base = 2200 if len(stones) < 2 else 2600
+    else:
+        base = 1500
+    if any(x in PREMIUM for x in stones) and base >= 950: base += 200
+    return base
 
 def slugify(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
@@ -167,8 +192,11 @@ for idx, (name, t, stones, feat) in P.items():
         "stones": stones, "collections": sorted({GROUP.get(s, "otros") for s in stones}),
         "silver": ley, "size": size, "adjustable": "ajustable" in low,
         "techniques": techs, "lead": lead, "lore": lore,
-        "price": price(t, stones, low, feat),
-        "status": "disponible" if year >= 2025 else "vendido",
+        "price": WA[idx][0] if idx in WA else price(t, stones, low, feat),
+        "priceConfirmed": idx in WA,
+        "inWhatsappCatalog": idx in WA,
+        "waIndex": WA[idx][1] if idx in WA else None,
+        "status": "disponible" if (idx in WA or year >= 2025) else "vendido",
         "featured": feat, "date": date, "likes": p.get("likes"),
         "ig": f"https://www.instagram.com/p/{p['code']}/", "code": p["code"],
         "hiImages": imgs, "thumb": f"{idx:03d}_{p['code']}.jpg",

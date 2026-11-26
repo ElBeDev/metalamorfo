@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { byLikes, fmt, media, products, type Product } from "@/lib/catalog";
+import { availableNow, fmt, media, products, type Product } from "@/lib/catalog";
 import { STONES, stoneCount } from "@/lib/stones";
 import { SITE } from "@/lib/site";
 import { ProductCard } from "@/components/product-card";
@@ -19,7 +19,7 @@ const FORMS: { title: string; blurb: string; pick: (p: Product) => boolean; hero
 ];
 
 export default function Home() {
-  const loved = byLikes().slice(0, 4);
+  const ready = availableNow();
   const dijes = ["dije-obsidiana-y-granate", "amuleto-tres-piedras", "dije-opalo-y-musgo", "dije-moldavita"].map(P);
   const hands = ["abrazo-del-bosque", "anillo-labradorita-azul", "anillo-prehnita-y-turmalina", "anillo-jade-de-guatemala", "anillo-turquesa-pavonado", "anillo-ancho-piedra-luna"].map(P);
 
@@ -109,16 +109,20 @@ export default function Home() {
         <div className="wrap mt-10 text-center"><Link href="/encargos" className="btn reveal w-full max-w-xs">Cotiza tu pieza</Link></div>
       </section>
 
-      {/* 5 — LAS MÁS QUERIDAS */}
+      {/* 5 — LISTAS PARA LLEVARSE (catálogo real de WhatsApp) */}
       <section className="paper section">
         <div className="wrap text-center">
-          <h2 className="display h2 reveal">Las más queridas</h2>
-          <p className="lede reveal mt-4" style={d(80)}>Las piezas que más corazones juntaron en Instagram. Disponibles.</p>
+          <p className="eyebrow reveal">Disponibles hoy en el taller</p>
+          <h2 className="display h2 reveal mt-3" style={d(60)}>Listas para llevarse</h2>
+          <p className="lede reveal mt-4" style={d(120)}>Piezas terminadas, con su precio. Apártala y te la enviamos.</p>
         </div>
-        <div className="wrap mt-12 grid grid-cols-2 gap-x-3.5 gap-y-10 lg:grid-cols-4">
-          {loved.map((p, i) => (<div key={p.id} className="reveal" style={d(i * 80)}><ProductCard p={p} /></div>))}
+        <div className="wrap mt-12 grid grid-cols-2 gap-x-3.5 gap-y-10 lg:grid-cols-3 lg:gap-x-5">
+          {ready.map((p, i) => (<div key={p.id} className="reveal" style={d((i % 3) * 80)}><ProductCard p={p} sizes="(min-width:1024px) 33vw, 50vw" /></div>))}
         </div>
-        <div className="mt-12 text-center"><Link href="/tienda?orden=queridas" className="btn w-full max-w-xs sm:w-auto sm:min-w-72">Ver todas las piezas</Link></div>
+        <div className="wrap mt-12 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <Link href="/tienda?estado=ahora" className="btn w-full max-w-xs sm:w-auto sm:min-w-72">Ver disponibles</Link>
+          <a href={SITE.catalog} target="_blank" rel="noopener" className="btn btn--outline w-full max-w-xs sm:w-auto">Catálogo en WhatsApp</a>
+        </div>
       </section>
 
       {/* 6 — DIJES Y AMULETOS */}

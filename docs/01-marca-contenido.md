@@ -15,6 +15,7 @@
 | Hecho en | México (`#hechoenmexico`) |
 | Plata | Ley **.950** (la mayoría) y **.925** |
 | Web previa | Ninguna. Venta por DM ("Manda mensaje para cotizar") |
+| WhatsApp Business | **+52 1 427 167 7381** (lada 427, San Juan del Río, Qro.) · catálogo: https://wa.me/c/5214271677381 |
 | Ubicación | No publicada. Participa en ferias de **Amealco (Qro.)**, **Festival del Pulque**, **Feria Gastronómica de Hidalgo**, festival **medieval** → zona Querétaro / Hidalgo. *Confirmar con la dueña.* |
 
 ### Bio (textual)
@@ -85,9 +86,29 @@ Cada post trae una mini-ficha mineralógica (origen, formación, color, simbolis
 Se publican en número mexicano/US: 4–5, 5.5–7, 6–7.5, 6.5, 7, 7–8, 8, 9, 9–12 (ajustable), 10, 10.5. Muchos son **ajustables**.
 
 ### Precios
-**No hay precios publicados.** Todo es "manda mensaje para cotizar". Los precios en la web son **placeholder** y se definen en el panel admin.
+En Instagram no hay precios. El **catálogo de WhatsApp** sí los tiene (ver §3b); con esos se calibraron los demás, que se muestran como "precio de referencia".
 
 ---
+
+## 3b. Catálogo de WhatsApp Business (revisado 2026-11-26)
+Catálogo: https://wa.me/c/5214271677381. Contiene **6 piezas**, todas anillos de plata .950, con **precio real**. En la web aparecen como **"Disponible ahora"** y usan las fotos del catálogo (1600 px, sin recorte).
+
+| Pieza (web) | Título en el catálogo | Precio | IG |
+|---|---|---|---|
+| Anillo Turquesa Entorchado | Anillo Artesanal con turquesa, ajustable 9–12 | **$1,700** | 115 |
+| Anillo Rubí Estrella | Anillo Artesanal, alambre y pavonado | **$1,600** | 90 |
+| Anillo Peridoto Trenzado | Anillo Artesanal, bisel doble, trenzado, n.º 10.5 | **$1,500** | 118 |
+| Anillo Labradorita Aro Abierto | Anillo con aro abierto, n.º 9 | **$950** | 91 |
+| Anillos Sencillos de Turquesa | Anillos sencillos | **$600** | 89 |
+| Anillo Sencillo de Ámbar | Anillo sencillo, ámbar de Chiapas | **$600** | 121 |
+
+**Escala de precios deducida** (se usa para estimar el resto, marcado en la web como "precio de referencia"):
+- Anillo sencillo: $600
+- Anillo con piedra, sin detalles: $950
+- Anillo con detalles (alambre, pavonado, polvo de plata): $1,500
+- Anillo ancho, entorchado o trenzado: $1,600–1,700
+- Piedra premium (ópalo, moldavita, rubí…): +$200
+- Dijes (estimados): $950–1,800. Brazaletes (estimados): $2,200–2,600.
 
 ## 4. Voz y tono
 - Primera persona, cálida, cercana, con emojis de color de piedra (💚🩵💜🤍🖤❤️💛✨🌌).
@@ -128,9 +149,9 @@ Paleta natural de las fotos: **verdes de follaje, gris volcánico, plata, madera
 ---
 
 ## 7. Pendientes con la dueña
-- [ ] Precios reales y política (¿precio fijo o "desde"?).
+- [~] Precios: 6 reales del catálogo de WhatsApp; el resto son estimados.
 - [ ] Ciudad / punto de entrega, envíos (paquetería, costo).
-- [ ] WhatsApp / correo de contacto.
+- [x] WhatsApp: +52 1 427 167 7381 (Business, con catálogo). Falta correo.
 - [ ] ¿Qué piezas siguen disponibles? (las de 2023–2024 probablemente ya vendidas → "Archivo / Vendido").
 - [ ] Logo (no hay uno visible; se propone logotipo tipográfico).
 - [ ] Medios de pago (Mercado Pago / Stripe / transferencia).

@@ -1,7 +1,7 @@
 """Build web assets: catalog JSON + optimized WebP images.
 Usage (from repo root): python3 -I research/build_assets.py research .
 """
-import json, os, sys, subprocess
+import glob, json, os, sys, subprocess
 from PIL import Image, ImageOps
 
 R, W = sys.argv[1], sys.argv[2]
@@ -30,15 +30,18 @@ def hi_files(idx):
 COVER = {1: 2}  # product id -> index of the best cover photo
 for p in cat:
     files = [f"{IG}/hi/{f}" for f in hi_files(p["id"])] or [f"{IG}/img/{p['thumb']}"]
+    if p.get("waIndex") is not None:  # WhatsApp catalog photos: uncropped, up to 1600px
+        wa = sorted(glob.glob(f"{R}/wa/img/wa_{p['waIndex']}_*.jpg"))
+        if wa: files = wa
     if p["id"] in COVER and COVER[p["id"]] < len(files):
         files.insert(0, files.pop(COVER[p["id"]]))
     imgs = []
-    for j, f in enumerate(files[:5]):
+    for j, f in enumerate(files[:6]):
         name = f"{p['slug']}-{j}.webp"
         w, h = save(f, f"{OUTP}/{name}")
         imgs.append({"src": f"/piezas/{name}", "w": w, "h": h})
     p["images"] = imgs
-    for k in ("hiImages", "thumb", "code"): p.pop(k, None)
+    for k in ("hiImages", "thumb", "code", "waIndex"): p.pop(k, None)
 
 # lifestyle / editorial images: key -> post idx (+ optional carousel index)
 LIFE = {
