@@ -6,13 +6,15 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { RevealObserver } from "@/components/reveal";
 import { Gem } from "@/components/icons";
+import { SITE } from "@/lib/site";
 
 const instrument = Instrument_Serif({ variable: "--font-instrument", subsets: ["latin"], weight: "400", style: ["normal", "italic"] });
 const source = Source_Sans_3({ variable: "--font-source", subsets: ["latin"] });
 const figtree = Figtree({ variable: "--font-figtree", subsets: ["latin"] });
 const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin"] });
 
-const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000";
+// Absolute base for OG/Twitter image URLs: the real domain on Vercel, localhost in dev.
+const SITE_URL = process.env.VERCEL ? SITE.url : "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

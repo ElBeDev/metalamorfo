@@ -1,5 +1,6 @@
 export const SITE = {
   name: "Metal Amorfo",
+  url: "https://metalamorfo.cloud",
   tagline: "Joyería en plata hecha a mano",
   instagram: "https://www.instagram.com/metal_amorfo/",
   dm: "https://ig.me/m/metal_amorfo",
